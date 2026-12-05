@@ -1,0 +1,390 @@
+<head>
+    <script crossorigin="anonymous" integrity="sha256-hwg4gsxgFZhOsEEamdOYGBf13FyQuiTwlAQgxVSNgt4="
+        src="https://code.jquery.com/jquery-3.2.1.min.js"></script>
+
+    <!-- Google AdSense Using Machine Learning Code -->
+    <script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+    <script>
+        (adsbygoogle = window.adsbygoogle || []).push({
+            google_ad_client: "ca-pub-3071098372371409",
+            enable_page_level_ads: true
+        });
+    </script>
+
+    <script>
+        $(document).ready(function () {
+                $.ajax({
+                        url: "https://raw.githubusercontent.com/ashishjain1547/bookSummariesAndReviews/main/links_to_book_clubs.json",
+                        success: function (result) {
+                                let grouplink = JSON.parse(result)['current book club'];
+                                $("#customWhatsAppGroupLinkWrapper").html(
+                                        `
+                <h2 class="custom_link_h2"><a href="${grouplink}" target="_blank"> 
+                    <span>Join us on:</span>
+                    <span class="customLink"><i class="fa fa-whatsapp"></i> Whatsapp </span>
+                    </a>
+                </h2>
+                `
+                                );
+                        }
+                });
+        });
+    </script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <style>
+         /* ========== BLOGGER LEVEL STYLES ========== */
+        .post-body {
+            font-size: 16px;
+        }
+
+        .main-inner .column-center-inner { padding: 0px; }
+
+        .main-inner .column-center-inner .section { margin: 5px; }
+
+        .content-inner { padding: 0; }
+
+
+        pre {
+            white-space: pre-wrap;
+            white-space: -moz-pre-wrap;
+            white-space: -pre-wrap;
+            white-space: -o-pre-wrap;
+            word-wrap: break-word;
+        }
+
+        .customLink {
+            background-color: #4CAF50;
+            border: none;
+            color: white !important;
+            padding: 8px 13px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 14px;
+            margin: 4px 2px;
+            cursor: pointer;
+        }
+
+        .customLink:hover {
+            text-decoration: none;
+        }
+
+        div.code-block-decoration.footer {
+            display: none;
+        }
+
+        button.export-sheets-button-wrapper {
+            display: none;
+        }
+    </style>
+
+    <style>
+        .custom_link_h2 a {
+            color: black;
+            text-decoration: none;
+            text-align: center;
+        }
+
+        .custom_link_h2 a:hover {
+            color: black;
+        }
+
+        .custom_link_h2 a:active {
+            color: black;
+        }
+
+        .custom_link_h2 span {
+            translate: 0px -5px;
+            display: inline-block;
+        }
+
+        .custom_link_h2 img {
+            width: 100px;
+            padding: 0px;
+            border: none;
+            box-shadow: none;
+        }
+    </style>
+    <style>
+        .customul {
+            list-style: none;
+        }
+
+        [aria-hidden='true'] {
+            display: none;
+        }
+
+        .custom_iframe {
+            width: 100%;
+            height: 305px;
+        }
+
+        div.customOuterWrapper i.ib {
+            color: #58a6ff;
+        }
+
+        div.customOuterWrapper i.ig {
+            color: #3fb950;
+        }
+
+        div.customOuterWrapper .customTable td {
+            padding: 2px;
+        }
+
+        div.customOuterWrapper ol {
+            display: block;
+            list-style-type: decimal;
+            margin-block-start: 0em;
+            margin-block-end: 0em;
+            padding-inline-start: 18px;
+            unicode-bidi: isolate;
+        }
+
+        div.customOuterWrapper ol li p {
+            padding: 0px;
+            margin: 0px;
+            display: inline;
+        }
+
+        /* ========== DARK THEME — Blog Content Wrapper ========== */
+        div.customOuterWrapper {
+            background-color: #0d1117;
+            color: #c9d1d9;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            border-radius: 10px;
+            line-height: 1.85;
+            margin: 0 auto;
+            padding: 1px 20px; 
+        }
+
+        div.customOuterWrapper h1 {
+            color: #f0c040;
+            font-size: 1.9rem;
+            border-bottom: 2px solid #30363d;
+            padding-bottom: 0.5rem;
+            margin-top: 1.5rem;
+        }
+        div.customOuterWrapper h2 {
+            color: #e3b341;
+            font-size: 1.4rem;
+            margin-top: 1.8rem;
+        }
+        div.customOuterWrapper h3,
+        div.customOuterWrapper h4 {
+            color: #d4a72c;
+        }
+
+        div.customOuterWrapper p {
+            margin: 1rem 0;
+        }
+
+        div.customOuterWrapper a {
+            color: #58a6ff;
+            text-decoration: none;
+        }
+        div.customOuterWrapper a:hover {
+            text-decoration: underline;
+        }
+
+        div.customOuterWrapper strong,
+        div.customOuterWrapper b {
+            color: #f0c040;padding: 2rem 2.5rem;
+        }
+
+        div.customOuterWrapper ul {
+            padding-left: 1.5rem;
+            margin: 0.8rem 0;
+        }
+        div.customOuterWrapper li {
+            margin: 0.4rem 0;
+        }
+
+        div.customOuterWrapper blockquote {
+            border-left: 4px solid #f0c040;
+            margin: 1.2rem 0;
+            padding: 0.6rem 1.2rem;
+            background: #161b22;
+            border-radius: 0 6px 6px 0;
+            font-style: italic;
+        }
+
+        /* ---- Table Styles ---- */
+        div.customOuterWrapper table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 1.2rem 0;
+            font-size: 0.95rem;
+        }
+        div.customOuterWrapper thead {
+            background-color: #1a2332;
+        }
+        div.customOuterWrapper th {
+            color: #f0c040;
+            padding: 10px 12px;
+            text-align: left;
+            border-bottom: 2px solid #30363d;
+        }
+        div.customOuterWrapper td {
+            padding: 8px 12px;
+            border-bottom: 1px solid #21262d;
+        }
+        div.customOuterWrapper tr:hover {
+            background-color: #161b22;
+        }
+
+        /* ---- Video embed ---- */
+        div.video-embed {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        /* ========== RESPONSIVE ========== */
+        @media (max-width: 768px) {
+            div.customOuterWrapper {
+                font-size: 14px;
+                border-radius: 4px;
+            }
+            div.customOuterWrapper h1 {
+                font-size: 1.5rem;
+            }
+            div.customOuterWrapper h2 {
+                font-size: 1.2rem;
+            }
+            .custom_iframe {
+                height: 220px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            div.customOuterWrapper {
+                padding: 0.8rem;
+                font-size: 13px;
+            }
+            div.customOuterWrapper h1 {
+                font-size: 1.3rem;
+            }
+            div.customOuterWrapper h2 {
+                font-size: 1.1rem;
+            }
+            .custom_iframe {
+                height: 180px;
+            }
+        }
+    </style>
+
+</head>
+
+<div id="customWhatsAppGroupLinkWrapper"></div>
+<!-- post-navigation:header:start -->
+<div class="postNavigation"><a class="customLink" href="https://survival8.blogspot.com/2026/12/the-six-enemies-within-what-shadripu.html" target="_blank" rel="noopener noreferrer">&laquo; Previous</a></div>
+<!-- post-navigation:header:end -->
+
+
+
+<div class="customOuterWrapper">
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/dEUEEuMI1us" frameborder="0" allowfullscreen></iframe>
+    <h1>Krishna or Buddha: Two Roads from the Same Suffering</h1>
+
+    <p>Imagine standing at a fork in the road. On one side, a life of family, politics, love and war. On the other, a life of silence, renunciation and meditation. This is not a hypothetical question confined to ancient India. It is the living choice between two of the most influential teachers in human history: Shri Krishna and Gautam Buddha. Both wanted to free human beings from suffering. Both left behind spiritual technologies that still work. But their maps of liberation point in radically different directions.</p>
+
+    <p>To understand the difference, we cannot begin with their philosophies alone. We must begin with their lives. A teacher's diagnosis is shaped by the wounds he has seen, the roles he has played and the questions he could not ignore.</p>
+
+    <h2>The Lives That Shaped the Teachings</h2>
+
+    <p>Krishna was born in Mathura, raised in Gokul and Vrindavan, and later became the ruler of Dwarka. His life was not removed from conflict. He navigated friendship, love, politics, war and family responsibility. During the Mahabharata, he stood on the battlefield not as a spectator but as Arjuna's charioteer and guide. He did not walk away from the mess. He entered it and taught from inside it.</p>
+
+    <p>Buddha's starting point was different. Born as Prince Siddhartha in the Shakya clan of Kapilavastu, he had comfort, a wife, Yashodhara, and a son, Rahul. Yet the sight of an old man, a sick man, a corpse and a monk unsettled him. At the age of 29, he left the palace, not because life was unbearable, but because he needed to understand the suffering that no amount of comfort could erase. After years of meditation, he attained enlightenment under the Bodhi tree at Bodh Gaya.</p>
+
+    <p>The contrast is sharp. Krishna stayed inside the world and reframed duty. Buddha left the world and then returned with a diagnosis. One did not simply give better advice. They saw the human problem differently.</p>
+
+    <h2>A Table of Divergences</h2>
+
+    <table border="1" cellspacing="0" cellpadding="8">
+        <tr>
+            <th>Dimension</th>
+            <th>Krishna</th>
+            <th>Buddha</th>
+        </tr>
+        <tr>
+            <td>Core diagnosis</td>
+            <td>Attachment to results while ignoring one's own duty</td>
+            <td>Craving, known as trishna, and ignorance of impermanence</td>
+        </tr>
+        <tr>
+            <td>Primary method</td>
+            <td>Nishkama karma, action without clinging to outcomes</td>
+            <td>The Middle Way, mindfulness and the cessation of craving</td>
+        </tr>
+        <tr>
+            <td>View of self</td>
+            <td>Eternal atman, the unchanging soul</td>
+            <td>Anatman, no permanent self; the five skandhas</td>
+        </tr>
+        <tr>
+            <td>Ultimate goal</td>
+            <td>Moksha, liberation from birth and death</td>
+            <td>Nirvana, the blowing out of mental fires</td>
+        </tr>
+    </table>
+
+    <h2>Karma Yoga and the Middle Way</h2>
+
+    <p>In the Bhagavad Gita, Krishna rejects escape. He tells Arjuna that action is unavoidable and that the solution is not to run from difficult situations but to understand one's dharma. The most cited verse is worth repeating:</p>
+
+    <blockquote>"You have a right to action alone, never to its fruits. Do not become a cause of the fruits of action, and do not be attached to inaction."<br>
+    - Bhagavad Gita 2.47</blockquote>
+
+    <p>This is Karma Yoga. You act, but you do not let the result become the owner of your peace. Failure and success are both treated as passing events, not as verdicts on your worth.</p>
+
+    <p>Buddha arrived at a different method: the Middle Way. After experiencing palace luxury and then extreme asceticism, Siddhartha saw that neither self-indulgence nor self-torture produced freedom. The Middle Way avoids both extremes. It is not a philosophy of passivity, but a disciplined path of ethical conduct, mental cultivation and wisdom.</p>
+
+    <h2>Desire: Attachment or Craving?</h2>
+
+    <p>One of the most practical questions is whether desire itself is the enemy. Krishna does not say that all desire is evil. He says that the trouble begins with attachment. In the Bhagavad Gita 2.62-63, he traces a psychological chain: constant thinking about an object creates attachment; attachment creates desire; obstructed desire becomes anger; anger disturbs reason; and disturbed reason destroys judgment.</p>
+
+    <p>Buddha's Four Noble Truths point to a similar fire, but he names it differently. In his first sermon, the Dhammacakkappavattana Sutta, he identifies craving, trishna, as the origin of suffering. This craving is not limited to money or pleasure. It includes the demand that life arrange itself according to our preferences. A career ambition may be healthy, but if your entire happiness depends on always being ahead of others, craving has taken over the mind.</p>
+
+    <p>Krishna says: act without attachment. Buddha says: see the craving and let it go. Both agree that the object is not the root problem. The clinging is.</p>
+
+    <h2>The Mind in Training</h2>
+
+    <p>Both teachers knew that an uncontrolled mind is a source of misery. Krishna emphasizes practice and detachment as the means to steady the mind. His instruction is active: train the mind to return to duty, again and again, without being pulled away by sensory noise.</p>
+
+    <p>Buddha emphasizes awareness of the mind itself. In mindfulness practice, anger is not suppressed. You watch it arise. You notice how it heats the body and narrows perception. You refuse to become the anger. This is not the same as Krishna's call to disciplined action, but it is not incompatible with it.</p>
+
+    <h2>Atman versus Anatman: The Real Fault Line</h2>
+
+    <p>At the philosophical core, the two paths cannot be flattened into one. Krishna teaches in the Bhagavad Gita 2.20 that the self is eternal: it is neither born nor does it die. The body changes, but the soul remains. Buddha's principle of anatman says the opposite. When you examine what you call the self, you find only five aggregates: form, feeling, perception, mental formations and consciousness. All of them change. There is no permanent, independent soul to cling to.</p>
+
+    <p>This is not a minor difference. One path rests on an unchanging spiritual identity. The other dissolves that identity as the final illusion. They may both reduce suffering, but they are not the same philosophy.</p>
+
+    <h2>Moksha and Nirvana</h2>
+
+    <p>For Krishna, moksha is liberation from the cycle of birth and death and union with the divine. That liberation can be approached through Karma Yoga, Jnana Yoga and Bhakti Yoga. For Buddha, nirvana is the extinguishing of greed, hatred and delusion. When those flames go out, the cycle of suffering and rebirth ends.</p>
+
+    <p>One points toward a permanent soul meeting the divine. The other points toward the end of the illusion of a permanent self. Both promise peace, but they define peace differently.</p>
+
+    <h2>What This Means for a Generation in Conflict</h2>
+
+    <p>Today's struggle rarely looks like Kurukshetra, but it is real. People are caught between career, family, money, relationships and mental health. Social media has made comparison a daily ritual. Failure can feel like identity collapse. Love can turn into anxious possessiveness.</p>
+
+    <p>After years of hard work, if you fail, Krishna's nishkama karma says: your right is to the effort, not to the fruit. This does not mean you stop trying. It means you stop making your self-respect conditional on the outcome. Buddha's teaching goes further inward: the pain of failure is not caused only by the event, but by the mental reactions and stories we build around it. You can observe that pain without becoming it.</p>
+
+    <p>In relationships, the same dynamic appears. If your entire emotional survival depends on another person's constant presence, Buddha's insight into impermanence and craving becomes essential. Krishna's teaching adds another layer: love without attachment is not detachment from care; it is the removal of ownership. You can love someone deeply without turning them into your property.</p>
+
+    <p>Social media comparison works through the same machinery. Krishna would redirect attention to duty and effort. Buddha would have you sit with the dissatisfaction, notice the craving for status, and refuse to act on it immediately. One gives the mind a direction. The other gives you the ability to see the mind's activity without drowning in it.</p>
+
+    <h2>The Choice Is Not Always Either/Or</h2>
+
+    <p>So whose path is right? The honest answer is that it depends on your circumstances, temperament and stage of life. Some need Krishna's insistence on staying inside the world and acting without attachment. Others need Buddha's discipline of withdrawal and mindfulness to break the spell of craving.</p>
+
+    <p>The mistake is to treat these as rival religions and miss their shared insight. Both agree that suffering is deepened by clinging. Both agree that peace requires training, not just belief. The real question is not whether Krishna was right or Buddha was right. The real question is whether you can use these two ancient mirrors to see your own mind more clearly.</p>
+
+    <p>If you had to choose, would you build your life around Krishna's Karma Yoga or Buddha's Middle Way? Or does the smarter path borrow from both without pretending they are identical?</p>
+</div>
+<!-- post-navigation:footer:start -->
+<div class="postNavigation"><a class="customLink" href="https://survival8.blogspot.com/2026/12/the-six-enemies-within-what-shadripu.html" target="_blank" rel="noopener noreferrer">&laquo; Previous</a></div>
+<!-- post-navigation:footer:end -->

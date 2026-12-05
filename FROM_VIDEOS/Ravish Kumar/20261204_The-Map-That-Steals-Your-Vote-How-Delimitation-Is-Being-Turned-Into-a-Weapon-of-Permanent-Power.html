@@ -1,0 +1,381 @@
+<head>
+    <script crossorigin="anonymous" integrity="sha256-hwg4gsxgFZhOsEEamdOYGBf13FyQuiTwlAQgxVSNgt4="
+        src="https://code.jquery.com/jquery-3.2.1.min.js"></script>
+
+    <!-- Google AdSense Using Machine Learning Code -->
+    <script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+    <script>
+        (adsbygoogle = window.adsbygoogle || []).push({
+            google_ad_client: "ca-pub-3071098372371409",
+            enable_page_level_ads: true
+        });
+    </script>
+
+    <script>
+        $(document).ready(function () {
+                $.ajax({
+                        url: "https://raw.githubusercontent.com/ashishjain1547/bookSummariesAndReviews/main/links_to_book_clubs.json",
+                        success: function (result) {
+                                let grouplink = JSON.parse(result)['current book club'];
+                                $("#customWhatsAppGroupLinkWrapper").html(
+                                        `
+                <h2 class="custom_link_h2"><a href="${grouplink}" target="_blank"> 
+                    <span>Join us on:</span>
+                    <span class="customLink"><i class="fa fa-whatsapp"></i> Whatsapp </span>
+                    </a>
+                </h2>
+                `
+                                );
+                        }
+                });
+        });
+    </script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <style>
+         /* ========== BLOGGER LEVEL STYLES ========== */
+        .post-body {
+            font-size: 16px;
+        }
+
+        .main-inner .column-center-inner { padding: 0px; }
+
+        .main-inner .column-center-inner .section { margin: 5px; }
+
+        .content-inner { padding: 0; }
+
+
+        pre {
+            white-space: pre-wrap;
+            white-space: -moz-pre-wrap;
+            white-space: -pre-wrap;
+            white-space: -o-pre-wrap;
+            word-wrap: break-word;
+        }
+
+        .customLink {
+            background-color: #4CAF50;
+            border: none;
+            color: white !important;
+            padding: 8px 13px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 14px;
+            margin: 4px 2px;
+            cursor: pointer;
+        }
+
+        .customLink:hover {
+            text-decoration: none;
+        }
+
+        div.code-block-decoration.footer {
+            display: none;
+        }
+
+        button.export-sheets-button-wrapper {
+            display: none;
+        }
+    </style>
+
+    <style>
+        .custom_link_h2 a {
+            color: black;
+            text-decoration: none;
+            text-align: center;
+        }
+
+        .custom_link_h2 a:hover {
+            color: black;
+        }
+
+        .custom_link_h2 a:active {
+            color: black;
+        }
+
+        .custom_link_h2 span {
+            translate: 0px -5px;
+            display: inline-block;
+        }
+
+        .custom_link_h2 img {
+            width: 100px;
+            padding: 0px;
+            border: none;
+            box-shadow: none;
+        }
+    </style>
+    <style>
+        .customul {
+            list-style: none;
+        }
+
+        [aria-hidden='true'] {
+            display: none;
+        }
+
+        .custom_iframe {
+            width: 100%;
+            height: 305px;
+        }
+
+        div.customOuterWrapper i.ib {
+            color: #58a6ff;
+        }
+
+        div.customOuterWrapper i.ig {
+            color: #3fb950;
+        }
+
+        div.customOuterWrapper .customTable td {
+            padding: 2px;
+        }
+
+        div.customOuterWrapper ol {
+            display: block;
+            list-style-type: decimal;
+            margin-block-start: 0em;
+            margin-block-end: 0em;
+            padding-inline-start: 18px;
+            unicode-bidi: isolate;
+        }
+
+        div.customOuterWrapper ol li p {
+            padding: 0px;
+            margin: 0px;
+            display: inline;
+        }
+
+        /* ========== DARK THEME — Blog Content Wrapper ========== */
+        div.customOuterWrapper {
+            background-color: #0d1117;
+            color: #c9d1d9;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            border-radius: 10px;
+            line-height: 1.85;
+            margin: 0 auto;
+            padding: 1px 20px; 
+        }
+
+        div.customOuterWrapper h1 {
+            color: #f0c040;
+            font-size: 1.9rem;
+            border-bottom: 2px solid #30363d;
+            padding-bottom: 0.5rem;
+            margin-top: 1.5rem;
+        }
+        div.customOuterWrapper h2 {
+            color: #e3b341;
+            font-size: 1.4rem;
+            margin-top: 1.8rem;
+        }
+        div.customOuterWrapper h3,
+        div.customOuterWrapper h4 {
+            color: #d4a72c;
+        }
+
+        div.customOuterWrapper p {
+            margin: 1rem 0;
+        }
+
+        div.customOuterWrapper a {
+            color: #58a6ff;
+            text-decoration: none;
+        }
+        div.customOuterWrapper a:hover {
+            text-decoration: underline;
+        }
+
+        div.customOuterWrapper strong,
+        div.customOuterWrapper b {
+            color: #f0c040;padding: 2rem 2.5rem;
+        }
+
+        div.customOuterWrapper ul {
+            padding-left: 1.5rem;
+            margin: 0.8rem 0;
+        }
+        div.customOuterWrapper li {
+            margin: 0.4rem 0;
+        }
+
+        div.customOuterWrapper blockquote {
+            border-left: 4px solid #f0c040;
+            margin: 1.2rem 0;
+            padding: 0.6rem 1.2rem;
+            background: #161b22;
+            border-radius: 0 6px 6px 0;
+            font-style: italic;
+        }
+
+        /* ---- Table Styles ---- */
+        div.customOuterWrapper table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 1.2rem 0;
+            font-size: 0.95rem;
+        }
+        div.customOuterWrapper thead {
+            background-color: #1a2332;
+        }
+        div.customOuterWrapper th {
+            color: #f0c040;
+            padding: 10px 12px;
+            text-align: left;
+            border-bottom: 2px solid #30363d;
+        }
+        div.customOuterWrapper td {
+            padding: 8px 12px;
+            border-bottom: 1px solid #21262d;
+        }
+        div.customOuterWrapper tr:hover {
+            background-color: #161b22;
+        }
+
+        /* ---- Video embed ---- */
+        div.video-embed {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        /* ========== RESPONSIVE ========== */
+        @media (max-width: 768px) {
+            div.customOuterWrapper {
+                font-size: 14px;
+                border-radius: 4px;
+            }
+            div.customOuterWrapper h1 {
+                font-size: 1.5rem;
+            }
+            div.customOuterWrapper h2 {
+                font-size: 1.2rem;
+            }
+            .custom_iframe {
+                height: 220px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            div.customOuterWrapper {
+                padding: 0.8rem;
+                font-size: 13px;
+            }
+            div.customOuterWrapper h1 {
+                font-size: 1.3rem;
+            }
+            div.customOuterWrapper h2 {
+                font-size: 1.1rem;
+            }
+            .custom_iframe {
+                height: 180px;
+            }
+        }
+    </style>
+
+</head>
+
+<div id="customWhatsAppGroupLinkWrapper"></div>
+<!-- post-navigation:header:start -->
+<div class="postNavigation"><a class="customLink" href="https://survival8.blogspot.com/p/personal-posts-index.html#customNewsByRavishKumarHeader" target="_blank">See All Articles</a> &nbsp;&nbsp; <a class="customLink" href="https://survival8.blogspot.com/2026/11/when-money-loses-american-midterm.html" target="_blank" rel="noopener noreferrer">&laquo; Previous</a></div>
+<!-- post-navigation:header:end -->
+
+
+
+<div class="customOuterWrapper">
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/i0eUEDjxBZM" frameborder="0" allowfullscreen></iframe>
+<h1>The Map That Steals Your Vote: How Delimitation Is Being Turned Into a Weapon of Permanent Power</h1>
+
+<p>In democracy, there is a sword that can sever its neck: gerrymandering. But there is also a shield. The shield belongs to the people. The question is whether the people will lift it. The Modi government, after the electoral jolt of 2024, seems determined to redraw the political map of India so that the sword remains forever in its hand. This is not speculation. It is already being tested in Assam and Jammu and Kashmir. It has been perfected in Hungary and attempted in America. The only difference is that Hungary's people lifted the shield. Will India's?</p>
+
+<h2>The Delimitation Trap</h2>
+
+<p>Let us first understand what is being planned. Delimitation, in its honest form, is meant to adjust parliamentary and assembly seats according to population changes. It is a routine exercise. But in the hands of a ruling party with a clear motive, it becomes a surgical instrument to neutralize the opposition permanently. The Women's Reservation Bill was passed with much fanfare, but its implementation has been made contingent on a fresh delimitation exercise. The message is carefully crafted: seats for women, yes, but only after boundaries are redrawn to the ruling party's advantage. The real goal is not women's representation. The real goal is to make sure that even if the people vote against the BJP, the BJP still wins.</p>
+
+<p>Look at the headlines. They scream about women's reservation. They whisper nothing about how the seats will be designed. That is the trap. The same trap was set in Assam. And the people did not even notice.</p>
+
+<h2>Assam: The Laboratory of Gerrymandering</h2>
+
+<p>Assam is where the plan was tested. After the 2008 national delimitation was completed, Assam, Jammu and Kashmir and Jharkhand were left out. The Election Commission was given the discretion to carry out delimitation whenever it wished. Curiously, delimitation happened in Assam and Jammu and Kashmir, but not in Jharkhand, where the government was not of the BJP. In Assam, the exercise was rushed through in less than two years, while the 2008 national delimitation took six years. Why the hurry?</p>
+
+<p>The design was systematic. Muslim-majority areas were broken up and scattered. Take the Barpeta Lok Sabha seat. In the old map of 2008, villages near Barpeta town were part of the constituency. In the new map of 2023, villages just 20 kilometres from Barpeta city were attached to the Dhubri constituency, which is 250 kilometres away. The Muslim population share in Barpeta dropped from 60 percent to 35 percent. For the first time, the BJP won that seat. This is not representation. This is a political surgery performed on the body of democracy.</p>
+
+<p>Across Assam, booth-level voting data was used to redraw constituencies. Muslim-majority booths were packed into certain constituencies so that their influence would be drowned. The shape of the Karimganj constituency, as redrawn, is so bizarre that it resembles the famous 1812 cartoon of a salamander-shaped district drawn by Governor Elbridge Gerry of Massachusetts. That is where the word "gerrymander" comes from. But now, in India, the scale is industrial. And it is being done not by a cartoonist, but by the Election Commission itself.</p>
+
+<p>What happened in Assam will happen across India. The formula is simple: reduce the influence of minorities and backward castes who have challenged upper-caste domination. The Constituent Assembly gave the Election Commission the power to draw boundaries, but it did not intend for that power to be used to erase the electoral voice of entire communities.</p>
+
+<h2>Jammu and Kashmir: Mountains as Political Barriers</h2>
+
+<p>The same game was played in Jammu and Kashmir after the abrogation of Article 370. New assembly seats were added, but the Kashmir Valley did not get a single new seat, while Jammu gained six. Muslim-majority seats were reduced from 13 to 10. The Rajouri and Poonch districts were torn away from their Lok Sabha seat and merged with Anantnag, despite the Pir Panjal mountain range lying between them. According to a report by Lov Puri in The Hindu, the only road connecting the two parts remains closed for four to six months every year due to snow. If a Member of Parliament had to travel from one part of the constituency to the other during those months, they would have to pass through another constituency entirely and spend 14 hours on the road.</p>
+
+<p>Why was this done? Because it reduces the influence of Muslim voters. The BJP did not even field a candidate in the Kashmir Valley after all this. That tells you everything. The game is not about winning seats. The game is about making sure that the opposition cannot win seats, no matter how many votes they get.</p>
+
+<h2>The Numbers Speak for Themselves</h2>
+
+<table border="1" cellpadding="6">
+<tr><th>Delimitation Event</th><th>Time Taken</th><th>Impact</th></tr>
+<tr><td>2008 national delimitation</td><td>6 years</td><td>Standard, with public consultation</td></tr>
+<tr><td>Jammu and Kashmir delimitation</td><td>over 2 years</td><td>Muslim-majority seats reduced from 13 to 10</td></tr>
+<tr><td>Assam delimitation (2023)</td><td>less than 2 years</td><td>Barpeta Muslim share down from 60% to 35%</td></tr>
+<tr><td>Proposed national delimitation</td><td>planned in 2 years</td><td>Potential to permanently alter opposition's prospects</td></tr>
+</table>
+
+<p>These numbers are not accidents. They are a pattern.</p>
+
+<h2>Hungary: How the People Turned the Shield</h2>
+
+<p>Viktor Orban in Hungary showed the world how gerrymandering can be done while appearing democratic. He was in power for 16 years. Every time he won an election, he changed the rules a little. In 2011, he reduced the size of parliament from 386 seats to 199. The public was happy: less government, less expense. But the real game was in how those new seats would be drawn. The Hungarian constitution had no clear method for that. Orban filled the vacuum. He redrew seats so that rural areas, where his support was strongest, had a much higher vote value than urban areas. A rural vote became three times more valuable than an urban vote. The opposition could win its own pocket seats, but Orban's party would win elsewhere with thin margins. That is the classic gerrymander: your opponent's votes are packed, your votes are spread.</p>
+
+<p>Then came Peter Magyar and the Tisza party. The opposition did something extraordinary: they stopped fighting among themselves. They united behind one candidate in every seat. Magyar walked 300 kilometres from Budapest to the Romanian border, held rallies in Orban strongholds, and the opposition built its own media ecosystem. Journalists left state-run newspapers and printed their own weekly from Slovakia, smuggling it back into Hungary. The result? Despite all the gerrymandering, Orban lost his two-thirds majority.</p>
+
+<p>This is called "dummy mandering" - the shield against the sword. In a gerrymandered system, the ruling party wins many seats by small margins. A small opposition wave can flip enough of those seats to change the outcome. The people of Hungary understood this. They lifted the shield.</p>
+
+<h2>America: Courts, Censuses and Chaos</h2>
+
+<p>In the United States, gerrymandering is an old sport. Before the 2022 midterm elections, Republican state governments began redrawing congressional maps. Donald Trump urged Texas to start delimitation five years before the next census. Texas added five new seats designed for Republicans. California, controlled by Democrats, responded with its own gerrymander. Florida eliminated four Democratic seats out of eight. Virginia proposed a map that would leave only one Republican seat. When challenged in court, the courts said racial discrimination had to be proven. Since politicians never explicitly say "we are reducing Black seats," the proof became impossible. The courts ended up endorsing gerrymandering. Yet the Republicans lost the midterms anyway.</p>
+
+<p>But India cannot copy the American experience. In America, different states were gerrymandering against each other. Here, there will be one national delimitation commission with one design across the entire country. There will be no competing gerrymander from opposition-ruled states. It will be a single, centralized map drawn by those in power.</p>
+
+<h2>Why India Is Not Hungary</h2>
+
+<p>Some people point to Hungary and say, "See, gerrymandering can be defeated." True. But the conditions in India are stacked against such a reversal. In Hungary, the opposition united behind one leader. In India, will every opposition party agree to field one candidate per seat behind Rahul Gandhi? No. Will they all agree that their own party symbol is less important than defeating the BJP? No. That is the harsh truth.</p>
+
+<p>Rahul Gandhi's social media pages are already being restricted. Facebook, YouTube, Instagram - the space for opposition voices is shrinking. The mainstream media constantly targets him. The Congress does not have thousands of crores for advertisements like the BJP. The opposition cannot even buy hoardings in many cities. Meanwhile, the government's massive communication machinery reaches every village through its own channels and through a pliant media.</p>
+
+<p>In Hungary, journalists created their own independent press because the state media had been captured. In India, independent journalism is under relentless pressure. Social media posts of opposition leaders are removed without explanation. The space for a Hungarian-style wave is minimal.</p>
+
+<p>And yet, the Indian public is not powerless. In 2024, this same public gave the BJP a shock. It denied the ruling party a clear majority. That shock is why the government now wants to change the map instead of changing its policies. The public has one job: to understand what is being stolen from them - the value of their vote.</p>
+
+<h2>The Only Shield Left: The People</h2>
+
+<p>The opposition parties may not save democracy. They are too busy saving themselves. The media may not save democracy. They are too busy saving their revenue. The courts may not save democracy. They have shown in America how gerrymandering can be blessed. The only shield left is the people. If the people understand that delimitation is not about population but about power, they can refuse to be silent. The farmers' movement showed that people can force a government to retreat. The paper leak protests showed that young people can come out in lakhs despite the cold. The anti-CAA movement showed that ordinary citizens can stand against a law they believe is unjust.</p>
+
+<p>So ask yourself: Are you willing to be a shield? Or will you let them redraw the map and make your vote disappear?</p>
+
+<h2>Criticisms</h2>
+
+<ul>
+<li>It has been claimed that delimitation is needed for population representation, yet in Assam, Muslim-majority areas were deliberately scattered to ensure BJP victories.</li>
+<li>It has been observed that the Women's Reservation Bill was passed with great publicity, but its implementation has been postponed until after favorable electoral boundaries are drawn.</li>
+<li>It has been documented by The Hindu that in Jammu and Kashmir, two districts were merged across a mountain range, forcing a 14-hour journey through another constituency merely to reduce Muslim voter influence.</li>
+<li>It has been alleged that the Election Commission's delimitation exercises in Assam and Jammu and Kashmir were rushed and carried out without adequate public consultation.</li>
+<li>It has been shown that the 2008 national delimitation took six years, while the Assam delimitation was completed in less than two years, raising questions about why such haste was necessary.</li>
+<li>It has been reported that social media platforms remove opposition content without clear justification, shrinking the space for counter-narratives.</li>
+<li>It has been noticed that mainstream media in India often project the women's reservation bill as the main story while burying the gerrymandering aspect of the same legislation.</li>
+<li>It has been argued that the ruling party's spokespersons mock Rahul Gandhi's outreach programs instead of engaging with the issue of electoral fairness.</li>
+<li>It has been pointed out that the opposition's inability to unite behind a single candidate across seats makes a Hungarian-style reversal almost impossible.</li>
+<li>It has been said that the government's focus on delimitation is not about population representation but about reducing the influence of minorities and backward castes who have challenged upper-caste political domination.</li>
+<li>It has been observed that public money is wasted on repeated delimitation exercises in Assam even though a national delimitation is imminent.</li>
+<li>It has been claimed that the promise of women's reservation is being used as a smokescreen for redrawing seats to favor the ruling party permanently.</li>
+<li>It has been documented that in Karimganj, the shape of the parliamentary constituency was so distorted after delimitation that it resembles gerrymandering from a cartoon.</li>
+<li>It has been reported that the Election Commission of India has not provided satisfactory answers for holding delimitation in Assam and Jammu and Kashmir while ignoring Jharkhand, where the government was not of the BJP.</li>
+<li>It has been said that the 2024 electoral jolt led the ruling party to focus on manipulating electoral machinery rather than addressing public grievances.</li>
+</ul>
+
+<p>The map is being drawn. The question is whether you will remain silent while your democracy is chopped into pieces that always fall in the same pocket.</p>
+</div>
+<!-- post-navigation:footer:start -->
+<div class="postNavigation"><a class="customLink" href="https://survival8.blogspot.com/p/personal-posts-index.html#customNewsByRavishKumarHeader" target="_blank">See All Articles</a> &nbsp;&nbsp; <a class="customLink" href="https://survival8.blogspot.com/2026/11/when-money-loses-american-midterm.html" target="_blank" rel="noopener noreferrer">&laquo; Previous</a></div>
+<!-- post-navigation:footer:end -->

@@ -1,0 +1,358 @@
+<head>
+    <script crossorigin="anonymous" integrity="sha256-hwg4gsxgFZhOsEEamdOYGBf13FyQuiTwlAQgxVSNgt4="
+        src="https://code.jquery.com/jquery-3.2.1.min.js"></script>
+
+    <!-- Google AdSense Using Machine Learning Code -->
+    <script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+    <script>
+        (adsbygoogle = window.adsbygoogle || []).push({
+            google_ad_client: "ca-pub-3071098372371409",
+            enable_page_level_ads: true
+        });
+    </script>
+
+    <script>
+        $(document).ready(function () {
+                $.ajax({
+                        url: "https://raw.githubusercontent.com/ashishjain1547/bookSummariesAndReviews/main/links_to_book_clubs.json",
+                        success: function (result) {
+                                let grouplink = JSON.parse(result)['current book club'];
+                                $("#customWhatsAppGroupLinkWrapper").html(
+                                        `
+                <h2 class="custom_link_h2"><a href="${grouplink}" target="_blank"> 
+                    <span>Join us on:</span>
+                    <span class="customLink"><i class="fa fa-whatsapp"></i> Whatsapp </span>
+                    </a>
+                </h2>
+                `
+                                );
+                        }
+                });
+        });
+    </script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <style>
+         /* ========== BLOGGER LEVEL STYLES ========== */
+        .post-body {
+            font-size: 16px;
+        }
+
+        .main-inner .column-center-inner { padding: 0px; }
+
+        .main-inner .column-center-inner .section { margin: 5px; }
+
+        .content-inner { padding: 0; }
+
+
+        pre {
+            white-space: pre-wrap;
+            white-space: -moz-pre-wrap;
+            white-space: -pre-wrap;
+            white-space: -o-pre-wrap;
+            word-wrap: break-word;
+        }
+
+        .customLink {
+            background-color: #4CAF50;
+            border: none;
+            color: white !important;
+            padding: 8px 13px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 14px;
+            margin: 4px 2px;
+            cursor: pointer;
+        }
+
+        .customLink:hover {
+            text-decoration: none;
+        }
+
+        div.code-block-decoration.footer {
+            display: none;
+        }
+
+        button.export-sheets-button-wrapper {
+            display: none;
+        }
+    </style>
+
+    <style>
+        .custom_link_h2 a {
+            color: black;
+            text-decoration: none;
+            text-align: center;
+        }
+
+        .custom_link_h2 a:hover {
+            color: black;
+        }
+
+        .custom_link_h2 a:active {
+            color: black;
+        }
+
+        .custom_link_h2 span {
+            translate: 0px -5px;
+            display: inline-block;
+        }
+
+        .custom_link_h2 img {
+            width: 100px;
+            padding: 0px;
+            border: none;
+            box-shadow: none;
+        }
+    </style>
+    <style>
+        .customul {
+            list-style: none;
+        }
+
+        [aria-hidden='true'] {
+            display: none;
+        }
+
+        .custom_iframe {
+            width: 100%;
+            height: 305px;
+        }
+
+        div.customOuterWrapper i.ib {
+            color: #58a6ff;
+        }
+
+        div.customOuterWrapper i.ig {
+            color: #3fb950;
+        }
+
+        div.customOuterWrapper .customTable td {
+            padding: 2px;
+        }
+
+        div.customOuterWrapper ol {
+            display: block;
+            list-style-type: decimal;
+            margin-block-start: 0em;
+            margin-block-end: 0em;
+            padding-inline-start: 18px;
+            unicode-bidi: isolate;
+        }
+
+        div.customOuterWrapper ol li p {
+            padding: 0px;
+            margin: 0px;
+            display: inline;
+        }
+
+        /* ========== DARK THEME — Blog Content Wrapper ========== */
+        div.customOuterWrapper {
+            background-color: #0d1117;
+            color: #c9d1d9;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            border-radius: 10px;
+            line-height: 1.85;
+            margin: 0 auto;
+            padding: 1px 20px; 
+        }
+
+        div.customOuterWrapper h1 {
+            color: #f0c040;
+            font-size: 1.9rem;
+            border-bottom: 2px solid #30363d;
+            padding-bottom: 0.5rem;
+            margin-top: 1.5rem;
+        }
+        div.customOuterWrapper h2 {
+            color: #e3b341;
+            font-size: 1.4rem;
+            margin-top: 1.8rem;
+        }
+        div.customOuterWrapper h3,
+        div.customOuterWrapper h4 {
+            color: #d4a72c;
+        }
+
+        div.customOuterWrapper p {
+            margin: 1rem 0;
+        }
+
+        div.customOuterWrapper a {
+            color: #58a6ff;
+            text-decoration: none;
+        }
+        div.customOuterWrapper a:hover {
+            text-decoration: underline;
+        }
+
+        div.customOuterWrapper strong,
+        div.customOuterWrapper b {
+            color: #f0c040;padding: 2rem 2.5rem;
+        }
+
+        div.customOuterWrapper ul {
+            padding-left: 1.5rem;
+            margin: 0.8rem 0;
+        }
+        div.customOuterWrapper li {
+            margin: 0.4rem 0;
+        }
+
+        div.customOuterWrapper blockquote {
+            border-left: 4px solid #f0c040;
+            margin: 1.2rem 0;
+            padding: 0.6rem 1.2rem;
+            background: #161b22;
+            border-radius: 0 6px 6px 0;
+            font-style: italic;
+        }
+
+        /* ---- Table Styles ---- */
+        div.customOuterWrapper table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 1.2rem 0;
+            font-size: 0.95rem;
+        }
+        div.customOuterWrapper thead {
+            background-color: #1a2332;
+        }
+        div.customOuterWrapper th {
+            color: #f0c040;
+            padding: 10px 12px;
+            text-align: left;
+            border-bottom: 2px solid #30363d;
+        }
+        div.customOuterWrapper td {
+            padding: 8px 12px;
+            border-bottom: 1px solid #21262d;
+        }
+        div.customOuterWrapper tr:hover {
+            background-color: #161b22;
+        }
+
+        /* ---- Video embed ---- */
+        div.video-embed {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        /* ========== RESPONSIVE ========== */
+        @media (max-width: 768px) {
+            div.customOuterWrapper {
+                font-size: 14px;
+                border-radius: 4px;
+            }
+            div.customOuterWrapper h1 {
+                font-size: 1.5rem;
+            }
+            div.customOuterWrapper h2 {
+                font-size: 1.2rem;
+            }
+            .custom_iframe {
+                height: 220px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            div.customOuterWrapper {
+                padding: 0.8rem;
+                font-size: 13px;
+            }
+            div.customOuterWrapper h1 {
+                font-size: 1.3rem;
+            }
+            div.customOuterWrapper h2 {
+                font-size: 1.1rem;
+            }
+            .custom_iframe {
+                height: 180px;
+            }
+        }
+    </style>
+
+</head>
+
+<div id="customWhatsAppGroupLinkWrapper"></div>
+
+
+
+<div class="customOuterWrapper">
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/QnCB4pTIXJ4" frameborder="0" allowfullscreen></iframe>
+<h1>मोटा मुनाफा, पतली सैलरी: महंगाई के दौर में अपनी वित्तीय रणनीति कैसे बदलें?</h1>
+
+<p>पिछले हफ्ते फिक्की के मंच से प्रधानमंत्री नरेंद्र मोदी ने कॉरपोरेट जगत से सीधा सवाल पूछा: सरकार की कारोबार-हितैषी नीतियों के बावजूद ज्यादा नौकरियां और बेहतर वेतन क्यों नहीं आए? यह सवाल सिर्फ कॉरपोरेट बोर्डरूम के लिए नहीं, हर वेतनभोगी की रसोई और बचत के लिए है।</p>
+
+<p>आंकड़े बताते हैं कि 2022 से 2025 के बीच वेतनभोगी कर्मचारियों की मासिक आय औसतन 5.5 फीसदी सालाना बढ़ी, जबकि 2017-18 से 2025-26 के बीच सूचीबद्ध गैर-वित्तीय और गैर-सरकारी कंपनियों का शुद्ध लाभ 19 फीसदी सालाना की दर से बढ़ा। 2 लाख करोड़ रुपये से बढ़कर 8 लाख करोड़ रुपये तक। यह अंतर ही आज की सबसे बड़ी आर्थिक पहेली है।</p>
+
+<h2>लाभ और वेतन का फर्क: आंकड़ों की जुबानी</h2>
+
+<table border="1" cellpadding="8">
+<thead>
+<tr><th>संकेतक</th><th>आंकड़ा</th></tr>
+</thead>
+<tbody>
+<tr><td>सूचीबद्ध गैर-वित्तीय, गैर-सरकारी कंपनियों का शुद्ध लाभ (2017-18 से 2025-26)</td><td>करीब 19% सालाना चक्रवृद्धि; 2 लाख करोड़ से 8 लाख करोड़ रुपये</td></tr>
+<tr><td>वेतनभोगी कर्मचारियों की मासिक आय वृद्धि (2022 से 2025)</td><td>5.5% सालाना</td></tr>
+<tr><td>स्वरोजगार आय वृद्धि (इसी दौरान)</td><td>5.3% सालाना</td></tr>
+<tr><td>अक्टूबर में खुदरा महंगाई</td><td>6.09% (RBI की सहन सीमा 6% से अधिक)</td></tr>
+<tr><td>खाद्य महंगाई</td><td>करीब 9%</td></tr>
+</tbody>
+</table>
+
+<p>ये आंकड़े दिखाते हैं कि कंपनियों के मुनाफे और आम कर्मचारी की आमदनी के बीच की खाई चौड़ी है। प्रधानमंत्री की नाराजगी इसी खाई को लेकर थी। लेकिन यह खाई बनी कैसे? इसके पीछे तीन बड़ी वजहें हैं।</p>
+
+<p>पहली, सितंबर 2019 में कॉरपोरेट टैक्स में भारी कटौती की गई। मकसद था कि कंपनियां निवेश बढ़ाएं, रोजगार बढ़ाएं और मेक इन इंडिया को गति दें। हुआ इसका उल्टा। विनिर्माण और उद्योग की अर्थव्यवस्था में हिस्सेदारी साल दर साल घटती गई। टैक्स भुगतान का हिस्सा 30 फीसदी से गिरकर 22 फीसदी रह गया, जिससे मुनाफा अपने आप बढ़ गया।</p>
+
+<p>दूसरी, महामारी के दौरान ब्याज दरें गिरने से कंपनियों की कर्ज चुकाने की लागत घट गई। तीसरी, नोटबंदी, जीएसटी के शुरुआती क्रियान्वयन और महामारी ने अर्थव्यवस्था को तेजी से औपचारिक बनाया। अनौपचारिक क्षेत्र को नुकसान हुआ, लेकिन सूचीबद्ध कंपनियों को फायदा हुआ।</p>
+
+<h2>क्यों नहीं बढ़ रहा कंपनियों का निवेश?</h2>
+
+<p>कंपनियां सिर्फ इसलिए निवेश नहीं करतीं कि सरकार ने टैक्स घटा दिया। वे तभी निवेश करती हैं जब भविष्य में खपत बढ़ने का भरोसा हो। अर्थशास्त्र में इसे रिवील्ड प्रेफरेंस कहते हैं। सीईओ टीवी पर भारत की विकास गाथा के कसीदे पढ़ते हैं, लेकिन जब बात पैसा लगाने की आती है तो उनके कदम पीछे हट जाते हैं।</p>
+
+<p>इसकी एक बड़ी वजह घरेलू कर्ज है। जून 2022 में भारत का कुल घरेलू कर्ज 89.1 लाख करोड़ रुपये यानी जीडीपी का 36.4 फीसदी था। मार्च 2026 तक यह बढ़कर 158.5 लाख करोड़ रुपये यानी जीडीपी का 45.6 फीसदी हो गया। लोग खपत के लिए कर्ज ले रहे हैं। लेकिन कर्ज से खरीदी गई खपत भविष्य की आमदनी को गिरवी रख देती है।</p>
+
+<p>एक और आंकड़ा चौंकाता है। 2024-25 में कारखाना मजदूर की औसत सालाना मजदूरी 2.28 लाख रुपये थी, यानी करीब 19,000 रुपये महीना। यह औपचारिक क्षेत्र का औसत है। साफ है कि बड़ी आबादी के पास खर्च करने की क्षमता ही सीमित है। जब खपत की संभावना कमजोर दिखती है, तो कंपनियां भी निवेश से कतराती हैं।</p>
+
+<h2>कर्मचारी की मोलभाव क्षमता क्यों घटी?</h2>
+
+<p>नेशनल काउंसिल ऑफ एप्लाइड इकोनॉमिक रिसर्च यानी एनसीएईआर के अनुमान के मुताबिक 2017-18 से 2023-24 के बीच हर साल करीब 1 से 1.2 करोड़ युवा वर्कफोर्स में शामिल हुए, जबकि हर साल करीब 50 लाख नौकरियों की कमी रही। नौकरी न मिलने पर लोग कुछ न कुछ करने लगते हैं क्योंकि भारत में बेरोजगार रहना किसी के बस की बात नहीं। यही पकोड़ानॉमिक्स है।</p>
+
+<p>करीब 56 फीसदी कार्यबल स्वरोजगार में है, लेकिन ये मीडिया में दिखने वाले उद्यमी नहीं हैं। ये मजबूरी के स्वरोजगारी हैं, जिनके पास न पूंजी है और न वे किसी और को रोजगार देते हैं। इसीलिए सरकारी नौकरियों के लिए ऐसी मारामारी है। एमबीए, इंजीनियर, पीएचडी तक चपरासी की भर्ती में आवेदन करते नजर आते हैं। साथ ही कौशल की भी भारी कमी है। बहुत से इंजीनियर बिना लंबी ट्रेनिंग के काम के लायक नहीं माने जाते। इन सबका नतीजा है कि कर्मचारी के पास वेतन पर मोलभाव करने की ताकत कम हो गई है।</p>
+
+<h2>महंगाई: सरकारी 6 फीसदी, आपकी जेब पर 15-20 फीसदी?</h2>
+
+<p>अक्टूबर में खुदरा महंगाई 6.09 फीसदी रही, लेकिन खाद्य महंगाई करीब 9 फीसदी थी। खाद्य पदार्थों का महंगाई की टोकरी में करीब 35 फीसदी वजन है। आप जितने गरीब होंगे, आपकी आय का उतना बड़ा हिस्सा खाने पर जाएगा। इसलिए गरीब के लिए असली महंगाई सरकारी दर से कहीं ज्यादा होती है।</p>
+
+<p>महंगाई को लेकर हम सब अपने सीमित अनुभवों से निष्कर्ष निकालते हैं। दिल्ली बनाम मुंबई खाने की बहस इसका सबसे अच्छा उदाहरण है। दिल्ली से मुंबई आए लोग जब वहां चोले भटूरे खोजते हैं तो निराश होते हैं, जबकि मुंबई का बॉम्बिल फ्राई दिल्ली में नहीं मिलता। दोनों शहरों का अपना खाना बढ़िया है, लेकिन हम अपनी आदत से तुलना कर बैठते हैं। ठीक यही महंगाई के साथ होता है।</p>
+
+<p>महाराष्ट्र में शहरी किराया महंगाई अक्टूबर में 3.1 फीसदी थी, जो मध्य मुंबई में रहने वाले किसी भी व्यक्ति के लिए मजाक जैसी है, क्योंकि वहां दफ्तरों के आने और पुरानी इमारतों के गिरने से किराए आसमान छू रहे हैं। दवाओं की आधिकारिक महंगाई 2.1 फीसदी है, लेकिन जो व्यक्ति महीने में 15-20 हजार रुपये की जीवनरक्षक दवा खरीदता है, उसके लिए कीमत में 20 फीसदी इजाफा भी भारी पड़ता है। बच्चों की ट्यूशन फीस की महंगाई 4.9 फीसदी है, लेकिन दिल्ली में यह 0.4 फीसदी है, जो सरकारी स्कूलों के भारी वजन के कारण संभव है। स्मार्टफोन या मोबाइल की कीमतें पिछले एक साल में 8.5 फीसदी बढ़ी हैं, और रेस्तरां में पके भोजन की कीमतें करीब 9 फीसदी बढ़ी हैं।</p>
+
+<p>इसका मतलब यह नहीं कि सरकारी महंगाई दर गलत है। सरकार औसत भारतीय की महंगाई नापती है, और औसत भारतीय एक कल्पना है। असली जरूरत अपनी महंगाई दर निकालने की है। अक्टूबर 2025 और अक्टूबर 2026 के डिजिटल खर्चों की तुलना करके आप अपनी निजी महंगाई दर का अंदाजा लगा सकते हैं।</p>
+
+<h2>क्या आप हर साल पे-कट ले रहे हैं?</h2>
+
+<p>हिंदी सिनेमा ने महंगाई पर कम गाने बनाए हैं, लेकिन जो बने वे सटीक हैं। 1974 की फिल्म रोटी कपड़ा और मकान का गाना कहता है, "बाकी जो बचा महंगाई मार गई।" और पीपली लाइव का गाना कहता है, "सखी सैयां तो खूब कमात हैं, महंगाई डायन खाए जात हैं।" यही आज वेतनभोगियों की सच्चाई है।</p>
+
+<p>महंगाई घटाने के बाद या तो आपकी असली सैलरी घट रही है, या आप रेड क्वीन इफेक्ट के शिकार हैं, यानी तेज दौड़कर भी उसी जगह खड़े हैं। कई लोगों का हाल तो इससे भी खराब है, वे दौड़कर पीछे जा रहे हैं। 2017-18 की तुलना में आज उनकी खरीद क्षमता कम है। सोशल मीडिया ने आकांक्षात्मक महंगाई भी बढ़ाई है। अमीरों की शादियां, फिल्मी सितारों की जिंदगी, हर रात मोबाइल पर दिखती है, और खर्च का लालच बढ़ता है।</p>
+
+<h2>वित्तीय योजना बदलना जरूरी</h2>
+
+<p>जब सैलरी में सार्थक बढ़ोतरी की उम्मीद नहीं रह गई, तो पुराना फॉर्मूला बदलना होगा। 60 की उम्र में रिटायरमेंट अब आसान नहीं। हर कुछ साल में नया कौशल सीखना होगा, ऐसा कौशल जिसके लिए कोई पैसा देने को तैयार हो। बच्चों की बुनियादी पढ़ाई जरूरी है, लेकिन महंगे अंतरराष्ट्रीय स्कूल की जरूरत नहीं। शादी पर आधी जमा पूंजी खर्च करने का दौर खत्म करना होगा।</p>
+
+<p>लाइफस्टाइल महंगाई पर लगाम लगाना सबसे जरूरी है। कार और फोन को ज्यादा समय चलाना होगा। हर साल नया फोन खरीदकर बचत बढ़ने की उम्मीद नहीं की जा सकती। लेकिन यह भी सच है कि अगर हर व्यक्ति खर्च काट देगा तो अर्थव्यवस्था की रफ्तार और धीमी होगी। इसे अर्थशास्त्र में फॉलेसी ऑफ कंपोजिशन कहते हैं। एक व्यक्ति का खर्च दूसरे की आमदनी है। फिर भी व्यक्तिगत स्तर पर हम इतना ही कर सकते हैं कि अपनी गाड़ी को सही दिशा में रखें।</p>
+
+<h2>निवेश में क्या करें, क्या न करें?</h2>
+
+<p>साइड हसल यानी क्रिएटर इकॉनमी में उतरना हर किसी का समाधान नहीं है। वहां पावर लॉ चलता है, यानी सबसे ऊपर के चंद लोग ही बड़ा पैसा कमाते हैं, जैसे फिल्मों और खेलों में होता है। इसके बजाय जरूरी है एक अच्छी तरह विविधतापूर्ण निवेश पोर्टफोलियो और धैर्य।</p>
+
+<p>सबसे बड़ा खतरा एरर ऑफ कमीशन है, यानी किसी टीवी एंकर या फाइनेंशियल इन्फ्लुएंसर की सलाह पर मीम स्टॉक या ट्रंप कॉइन जैसी चीजों में पैसा लगाना। इन्फ्लुएंसर का काम कंटेंट बनाना है, न कि आपको सही निवेश सलाह देना। अच्छा निवेश उबाऊ होता है। एक बार योजना बना ली, एलोकेशन तय कर लिया, तो बैठ जाइए। बार-बार ऐप खोलकर ट्रेड करना अमीर नहीं बनाता।</p>
+
+<p>अंत में, अपने पैसों को लेकर जागरूक रहना ही सबसे बड़ा बचाव है। अपनी महंगाई दर खुद निकालिए, खर्चों पर नजर रखिए, और किसी के भी बहकावे में आकर कमीशन की गलती मत कीजिए। कर्ज से खपत कुछ समय जरूर खरीद सकती है, लेकिन अर्थशास्त्री रेणु कोहली के शब्दों में, कर्ज सिर्फ समय खरीद सकता है, हमेशा के लिए नहीं।</p>
+
+<p>सैलरी ठहराव और महंगाई के इस दौर में जो लोग अपनी लागतें काबू में रखेंगे, अपनी असली महंगाई समझेंगे और उबाऊ लेकिन अनुशासित निवेश करेंगे, वही आगे बढ़ पाएंगे।</p>
+</div>

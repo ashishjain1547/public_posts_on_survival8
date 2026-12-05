@@ -1,0 +1,372 @@
+<head>
+    <script crossorigin="anonymous" integrity="sha256-hwg4gsxgFZhOsEEamdOYGBf13FyQuiTwlAQgxVSNgt4="
+        src="https://code.jquery.com/jquery-3.2.1.min.js"></script>
+
+    <!-- Google AdSense Using Machine Learning Code -->
+    <script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+    <script>
+        (adsbygoogle = window.adsbygoogle || []).push({
+            google_ad_client: "ca-pub-3071098372371409",
+            enable_page_level_ads: true
+        });
+    </script>
+
+    <script>
+        $(document).ready(function () {
+                $.ajax({
+                        url: "https://raw.githubusercontent.com/ashishjain1547/bookSummariesAndReviews/main/links_to_book_clubs.json",
+                        success: function (result) {
+                                let grouplink = JSON.parse(result)['current book club'];
+                                $("#customWhatsAppGroupLinkWrapper").html(
+                                        `
+                <h2 class="custom_link_h2"><a href="${grouplink}" target="_blank"> 
+                    <span>Join us on:</span>
+                    <span class="customLink"><i class="fa fa-whatsapp"></i> Whatsapp </span>
+                    </a>
+                </h2>
+                `
+                                );
+                        }
+                });
+        });
+    </script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <style>
+         /* ========== BLOGGER LEVEL STYLES ========== */
+        .post-body {
+            font-size: 16px;
+        }
+
+        .main-inner .column-center-inner { padding: 0px; }
+
+        .main-inner .column-center-inner .section { margin: 5px; }
+
+        .content-inner { padding: 0; }
+
+
+        pre {
+            white-space: pre-wrap;
+            white-space: -moz-pre-wrap;
+            white-space: -pre-wrap;
+            white-space: -o-pre-wrap;
+            word-wrap: break-word;
+        }
+
+        .customLink {
+            background-color: #4CAF50;
+            border: none;
+            color: white !important;
+            padding: 8px 13px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 14px;
+            margin: 4px 2px;
+            cursor: pointer;
+        }
+
+        .customLink:hover {
+            text-decoration: none;
+        }
+
+        div.code-block-decoration.footer {
+            display: none;
+        }
+
+        button.export-sheets-button-wrapper {
+            display: none;
+        }
+    </style>
+
+    <style>
+        .custom_link_h2 a {
+            color: black;
+            text-decoration: none;
+            text-align: center;
+        }
+
+        .custom_link_h2 a:hover {
+            color: black;
+        }
+
+        .custom_link_h2 a:active {
+            color: black;
+        }
+
+        .custom_link_h2 span {
+            translate: 0px -5px;
+            display: inline-block;
+        }
+
+        .custom_link_h2 img {
+            width: 100px;
+            padding: 0px;
+            border: none;
+            box-shadow: none;
+        }
+    </style>
+    <style>
+        .customul {
+            list-style: none;
+        }
+
+        [aria-hidden='true'] {
+            display: none;
+        }
+
+        .custom_iframe {
+            width: 100%;
+            height: 305px;
+        }
+
+        div.customOuterWrapper i.ib {
+            color: #58a6ff;
+        }
+
+        div.customOuterWrapper i.ig {
+            color: #3fb950;
+        }
+
+        div.customOuterWrapper .customTable td {
+            padding: 2px;
+        }
+
+        div.customOuterWrapper ol {
+            display: block;
+            list-style-type: decimal;
+            margin-block-start: 0em;
+            margin-block-end: 0em;
+            padding-inline-start: 18px;
+            unicode-bidi: isolate;
+        }
+
+        div.customOuterWrapper ol li p {
+            padding: 0px;
+            margin: 0px;
+            display: inline;
+        }
+
+        /* ========== DARK THEME — Blog Content Wrapper ========== */
+        div.customOuterWrapper {
+            background-color: #0d1117;
+            color: #c9d1d9;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            border-radius: 10px;
+            line-height: 1.85;
+            margin: 0 auto;
+            padding: 1px 20px; 
+        }
+
+        div.customOuterWrapper h1 {
+            color: #f0c040;
+            font-size: 1.9rem;
+            border-bottom: 2px solid #30363d;
+            padding-bottom: 0.5rem;
+            margin-top: 1.5rem;
+        }
+        div.customOuterWrapper h2 {
+            color: #e3b341;
+            font-size: 1.4rem;
+            margin-top: 1.8rem;
+        }
+        div.customOuterWrapper h3,
+        div.customOuterWrapper h4 {
+            color: #d4a72c;
+        }
+
+        div.customOuterWrapper p {
+            margin: 1rem 0;
+        }
+
+        div.customOuterWrapper a {
+            color: #58a6ff;
+            text-decoration: none;
+        }
+        div.customOuterWrapper a:hover {
+            text-decoration: underline;
+        }
+
+        div.customOuterWrapper strong,
+        div.customOuterWrapper b {
+            color: #f0c040;padding: 2rem 2.5rem;
+        }
+
+        div.customOuterWrapper ul {
+            padding-left: 1.5rem;
+            margin: 0.8rem 0;
+        }
+        div.customOuterWrapper li {
+            margin: 0.4rem 0;
+        }
+
+        div.customOuterWrapper blockquote {
+            border-left: 4px solid #f0c040;
+            margin: 1.2rem 0;
+            padding: 0.6rem 1.2rem;
+            background: #161b22;
+            border-radius: 0 6px 6px 0;
+            font-style: italic;
+        }
+
+        /* ---- Table Styles ---- */
+        div.customOuterWrapper table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 1.2rem 0;
+            font-size: 0.95rem;
+        }
+        div.customOuterWrapper thead {
+            background-color: #1a2332;
+        }
+        div.customOuterWrapper th {
+            color: #f0c040;
+            padding: 10px 12px;
+            text-align: left;
+            border-bottom: 2px solid #30363d;
+        }
+        div.customOuterWrapper td {
+            padding: 8px 12px;
+            border-bottom: 1px solid #21262d;
+        }
+        div.customOuterWrapper tr:hover {
+            background-color: #161b22;
+        }
+
+        /* ---- Video embed ---- */
+        div.video-embed {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        /* ========== RESPONSIVE ========== */
+        @media (max-width: 768px) {
+            div.customOuterWrapper {
+                font-size: 14px;
+                border-radius: 4px;
+            }
+            div.customOuterWrapper h1 {
+                font-size: 1.5rem;
+            }
+            div.customOuterWrapper h2 {
+                font-size: 1.2rem;
+            }
+            .custom_iframe {
+                height: 220px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            div.customOuterWrapper {
+                padding: 0.8rem;
+                font-size: 13px;
+            }
+            div.customOuterWrapper h1 {
+                font-size: 1.3rem;
+            }
+            div.customOuterWrapper h2 {
+                font-size: 1.1rem;
+            }
+            .custom_iframe {
+                height: 180px;
+            }
+        }
+    </style>
+
+</head>
+
+<div id="customWhatsAppGroupLinkWrapper"></div>
+
+
+
+<div class="customOuterWrapper">
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/aYddWaOoRVg" frameborder="0" allowfullscreen></iframe>
+
+    <h1>The Real Reason You Are Not Lazy: A Buddhist Parable and Six Sutras for Change</h1>
+
+    <p>Every morning, two kinds of people wake up. One kind moves toward their dreams. The other kind makes a new promise to start tomorrow. That tomorrow rarely comes. If this sounds familiar, you may believe you are lazy. But an old Buddhist story suggests something different: your problem is not laziness. It is the story you keep telling yourself about who you are.</p>
+
+    <p>The teaching attributed to Gautama Buddha is often retold as a parable, and although its exact historical origin is uncertain, its psychological core aligns with modern behavior science. The story goes like this. A man came to Buddha with sadness in his eyes. He said he had lost his life to laziness. He bought books but could not read them. He made goals but could not start. He wanted to change, but every time he lost.</p>
+
+    <h2>The Diagnosis We Get Wrong</h2>
+
+    <p>Buddha did not answer immediately. He stayed silent for a few moments. Then he asked a simple question: "How do you know that you are lazy?" The man said everyone told him so. His parents said it. His friends said it. Even he said it to himself. Buddha replied, "This is your biggest mistake. You are not lazy. You have only considered yourself lazy."</p>
+
+    <p>This is not just a spiritual idea. Psychologists have long observed that repeated self-labels become identity. When a person says "I cannot do it" again and again, the mind starts to believe it. Gradually, that belief becomes a habit. Identity gives birth to behavior. You become what you think about yourself every day.</p>
+
+    <h2>The Core Conflict: Mind Seeking Rest, Soul Seeking Growth</h2>
+
+    <p>The man was confused. If he was not lazy, why did he avoid work? Buddha explained, "Your mind wants rest. But your soul wants to move forward. Until there is no control over the mind, there will be no control over life."</p>
+
+    <p>This reframing matters. Laziness is not a fixed character flaw. It is a conflict between two internal forces. One part of you wants comfort. Another part wants growth. When comfort wins too often, you call yourself lazy. But the more helpful label is not a label at all. It is a skill you have not yet trained.</p>
+
+    <h2>Six Sutras for Ending the Habit of Laziness</h2>
+
+    <p>Buddha offered six practical principles. They are not grand promises. They are small, trainable shifts in perception and behavior.</p>
+
+    <h3>1. Start Small</h3>
+
+    <p>People get scared of mountains. But every mountain is crossed one step at a time. If reading for one hour feels impossible, read for five minutes. If running ten kilometers is too much, run one kilometer. The mind is not afraid of beginning. It is afraid of a big burden. Behavior scientist BJ Fogg calls this "Tiny Habits." He argues that small actions, repeated consistently, create lasting change because they feel easy and sustainable.</p>
+
+    <h3>2. Love the Process, Not the Result</h3>
+
+    <p>A person who loves only the destination gets tired on the way. A person who loves the journey never stops. This is central to Carol Dweck's research on growth mindset. When you focus on effort and learning, you build resilience. When you focus only on achievement, every setback feels like proof of failure. Small victories are the foundation of great success.</p>
+
+    <h3>3. Design Your Environment</h3>
+
+    <p>If the room is full of distractions, the mind will get distracted. If the mobile phone is in your hand all the time, the book will never be in your hand. If social media stays on until late at night, the morning alarm will also lose its power. James Clear writes in "Atomic Habits" that environment is the invisible hand that shapes human behavior. Successful people change their environment first. Then their habits begin to change on their own.</p>
+
+    <h3>4. Do Not Believe Every Thought</h3>
+
+    <p>When the mind says, "Do not do it today. Do it tomorrow," you do not have to obey. Buddha compared the mind to a naughty child. If you listen to it every time, it never grows up. Sometimes the right thing has to be done against the mind. This resembles a technique from Acceptance and Commitment Therapy called cognitive defusion. You learn to notice a thought without becoming it. A thought like "I do not feel like working" is just a mental event. It is not an order.</p>
+
+    <h3>5. Change Your Identity</h3>
+
+    <p>Do not look in the mirror every morning and say, "I am lazy." Instead, say, "I am someone who takes small steps." James Clear calls this identity-based habit change. Every action is a vote for the type of person you wish to become. When identity changes, faith changes. Then habits change. In the end, your whole life changes.</p>
+
+    <h3>6. Take Small Steps, Not Big Promises</h3>
+
+    <p>At the end of the story, the man decided he would no longer be a slave of his mind. He did not make huge promises. He only started taking small steps. After a few months, other people were the same. The world was the same. But that man had changed. Why? Because he changed his thinking before he changed his work.</p>
+
+    <h2>Old Story Versus New Story</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Old Story</th>
+                <th>New Story</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>I am lazy.</td>
+                <td>I am learning to train my mind.</td>
+            </tr>
+            <tr>
+                <td>I must change everything at once.</td>
+                <td>I will take one small step today.</td>
+            </tr>
+            <tr>
+                <td>I only care about the final result.</td>
+                <td>I focus on enjoying the process.</td>
+            </tr>
+            <tr>
+                <td>My environment is not my fault.</td>
+                <td>I can design my environment.</td>
+            </tr>
+            <tr>
+                <td>Every thought is true.</td>
+                <td>I can question an unhelpful thought.</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>Laziness Is a Habit, Not a Disease</h2>
+
+    <p>The most important line in this teaching may be the last one: laziness is not a disease. It is a habit of the mind. Habits can be changed. You do not need to be perfect. You only need to become a little better than yesterday. Success often begins not with a big decision, but with a small step taken today.</p>
+
+    <p>If this story resonates, share it with someone who is fighting more with their laziness than with their dreams. Remember that your future is not determined by luck. It is shaped by your daily habits. The mind can be trained. The first step is to stop calling yourself lazy and start calling yourself a beginner. That single shift may be enough to change everything.</p>
+
+</div>

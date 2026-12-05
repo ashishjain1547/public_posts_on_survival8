@@ -1,0 +1,380 @@
+<head>
+    <script crossorigin="anonymous" integrity="sha256-hwg4gsxgFZhOsEEamdOYGBf13FyQuiTwlAQgxVSNgt4="
+        src="https://code.jquery.com/jquery-3.2.1.min.js"></script>
+
+    <!-- Google AdSense Using Machine Learning Code -->
+    <script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+    <script>
+        (adsbygoogle = window.adsbygoogle || []).push({
+            google_ad_client: "ca-pub-3071098372371409",
+            enable_page_level_ads: true
+        });
+    </script>
+
+    <script>
+        $(document).ready(function () {
+                $.ajax({
+                        url: "https://raw.githubusercontent.com/ashishjain1547/bookSummariesAndReviews/main/links_to_book_clubs.json",
+                        success: function (result) {
+                                let grouplink = JSON.parse(result)['current book club'];
+                                $("#customWhatsAppGroupLinkWrapper").html(
+                                        `
+                <h2 class="custom_link_h2"><a href="${grouplink}" target="_blank"> 
+                    <span>Join us on:</span>
+                    <span class="customLink"><i class="fa fa-whatsapp"></i> Whatsapp </span>
+                    </a>
+                </h2>
+                `
+                                );
+                        }
+                });
+        });
+    </script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <style>
+         /* ========== BLOGGER LEVEL STYLES ========== */
+        .post-body {
+            font-size: 16px;
+        }
+
+        .main-inner .column-center-inner { padding: 0px; }
+
+        .main-inner .column-center-inner .section { margin: 5px; }
+
+        .content-inner { padding: 0; }
+
+
+        pre {
+            white-space: pre-wrap;
+            white-space: -moz-pre-wrap;
+            white-space: -pre-wrap;
+            white-space: -o-pre-wrap;
+            word-wrap: break-word;
+        }
+
+        .customLink {
+            background-color: #4CAF50;
+            border: none;
+            color: white !important;
+            padding: 8px 13px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 14px;
+            margin: 4px 2px;
+            cursor: pointer;
+        }
+
+        .customLink:hover {
+            text-decoration: none;
+        }
+
+        div.code-block-decoration.footer {
+            display: none;
+        }
+
+        button.export-sheets-button-wrapper {
+            display: none;
+        }
+    </style>
+
+    <style>
+        .custom_link_h2 a {
+            color: black;
+            text-decoration: none;
+            text-align: center;
+        }
+
+        .custom_link_h2 a:hover {
+            color: black;
+        }
+
+        .custom_link_h2 a:active {
+            color: black;
+        }
+
+        .custom_link_h2 span {
+            translate: 0px -5px;
+            display: inline-block;
+        }
+
+        .custom_link_h2 img {
+            width: 100px;
+            padding: 0px;
+            border: none;
+            box-shadow: none;
+        }
+    </style>
+    <style>
+        .customul {
+            list-style: none;
+        }
+
+        [aria-hidden='true'] {
+            display: none;
+        }
+
+        .custom_iframe {
+            width: 100%;
+            height: 305px;
+        }
+
+        div.customOuterWrapper i.ib {
+            color: #58a6ff;
+        }
+
+        div.customOuterWrapper i.ig {
+            color: #3fb950;
+        }
+
+        div.customOuterWrapper .customTable td {
+            padding: 2px;
+        }
+
+        div.customOuterWrapper ol {
+            display: block;
+            list-style-type: decimal;
+            margin-block-start: 0em;
+            margin-block-end: 0em;
+            padding-inline-start: 18px;
+            unicode-bidi: isolate;
+        }
+
+        div.customOuterWrapper ol li p {
+            padding: 0px;
+            margin: 0px;
+            display: inline;
+        }
+
+        /* ========== DARK THEME — Blog Content Wrapper ========== */
+        div.customOuterWrapper {
+            background-color: #0d1117;
+            color: #c9d1d9;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            border-radius: 10px;
+            line-height: 1.85;
+            margin: 0 auto;
+            padding: 1px 20px; 
+        }
+
+        div.customOuterWrapper h1 {
+            color: #f0c040;
+            font-size: 1.9rem;
+            border-bottom: 2px solid #30363d;
+            padding-bottom: 0.5rem;
+            margin-top: 1.5rem;
+        }
+        div.customOuterWrapper h2 {
+            color: #e3b341;
+            font-size: 1.4rem;
+            margin-top: 1.8rem;
+        }
+        div.customOuterWrapper h3,
+        div.customOuterWrapper h4 {
+            color: #d4a72c;
+        }
+
+        div.customOuterWrapper p {
+            margin: 1rem 0;
+        }
+
+        div.customOuterWrapper a {
+            color: #58a6ff;
+            text-decoration: none;
+        }
+        div.customOuterWrapper a:hover {
+            text-decoration: underline;
+        }
+
+        div.customOuterWrapper strong,
+        div.customOuterWrapper b {
+            color: #f0c040;padding: 2rem 2.5rem;
+        }
+
+        div.customOuterWrapper ul {
+            padding-left: 1.5rem;
+            margin: 0.8rem 0;
+        }
+        div.customOuterWrapper li {
+            margin: 0.4rem 0;
+        }
+
+        div.customOuterWrapper blockquote {
+            border-left: 4px solid #f0c040;
+            margin: 1.2rem 0;
+            padding: 0.6rem 1.2rem;
+            background: #161b22;
+            border-radius: 0 6px 6px 0;
+            font-style: italic;
+        }
+
+        /* ---- Table Styles ---- */
+        div.customOuterWrapper table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 1.2rem 0;
+            font-size: 0.95rem;
+        }
+        div.customOuterWrapper thead {
+            background-color: #1a2332;
+        }
+        div.customOuterWrapper th {
+            color: #f0c040;
+            padding: 10px 12px;
+            text-align: left;
+            border-bottom: 2px solid #30363d;
+        }
+        div.customOuterWrapper td {
+            padding: 8px 12px;
+            border-bottom: 1px solid #21262d;
+        }
+        div.customOuterWrapper tr:hover {
+            background-color: #161b22;
+        }
+
+        /* ---- Video embed ---- */
+        div.video-embed {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        /* ========== RESPONSIVE ========== */
+        @media (max-width: 768px) {
+            div.customOuterWrapper {
+                font-size: 14px;
+                border-radius: 4px;
+            }
+            div.customOuterWrapper h1 {
+                font-size: 1.5rem;
+            }
+            div.customOuterWrapper h2 {
+                font-size: 1.2rem;
+            }
+            .custom_iframe {
+                height: 220px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            div.customOuterWrapper {
+                padding: 0.8rem;
+                font-size: 13px;
+            }
+            div.customOuterWrapper h1 {
+                font-size: 1.3rem;
+            }
+            div.customOuterWrapper h2 {
+                font-size: 1.1rem;
+            }
+            .custom_iframe {
+                height: 180px;
+            }
+        }
+    </style>
+
+</head>
+
+<div id="customWhatsAppGroupLinkWrapper"></div>
+<!-- post-navigation:header:start -->
+<div class="postNavigation"><a class="customLink" href="https://survival8.blogspot.com/2026/12/when-strategy-outgrows-morality-krishna.html" target="_blank" rel="noopener noreferrer">&laquo; Previous</a> &nbsp;&nbsp; <a class="customLink" href="https://survival8.blogspot.com/2026/12/krishna-or-buddha-two-roads-from-same.html" target="_blank" rel="noopener noreferrer">Next &raquo;</a></div>
+<!-- post-navigation:header:end -->
+
+
+<div class="customOuterWrapper">
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/daUTUjLnzP0" frameborder="0" allowfullscreen></iframe>
+<h1>The Six Enemies Within: What the Shadripu Reveals About the Human Mind</h1>
+<p>In the Mahabharata, Krishna teaches Arjuna how to fight a war. But the most consequential battle a person ever fights is not on a field with chariots and conch shells. It is quieter, more private, and far more dangerous. It is the battle against the enemies that live inside the mind. The ancient Sanskrit tradition calls these the Shadripu, the six inner enemies. They are not born outside us. They are born from our own desires, fears, and habits of thought. And the most unsettling part is that most people never realize their decisions are being shaped by them.</p>
+<p>Western psychology might call them cognitive distortions or emotional dysregulation. The sages of ancient India called them Kama, Krodha, Lobha, Moha, Madha, and Matsarya. Understanding them is not an academic exercise. It is, quite literally, the difference between a life of repeated mistakes and a life of growing wisdom.</p>
+
+<h2>Kama: When Desire Hijacks Wisdom</h2>
+<p>The first enemy is Kama. In modern usage, the word is often reduced to physical desire. But the scriptures point to something broader: any intense craving that overpowers a person's discernment. When the desire to acquire something becomes so loud that the voice of right and wrong is silenced, Kama has taken the wheel.</p>
+<p>The Ramayana offers the defining case study in the character of Ravana. He was not a fool. He was a scholar, a powerful king, and a man of immense learning. He had conquered cities and accumulated knowledge. Yet his desire for Sita eclipsed all of it. He abducted her, broke the rules of dharma, and made an enemy of Rama. The tragedy is not that Ravana desired. The tragedy is that his desire consumed his wisdom. Knowledge without self-restraint turned out to be worthless in the moment that mattered most.</p>
+<p>The lesson is not that desire itself is wrong. The lesson is about control. A desire that helps you grow is a fuel. A desire that makes you forget consequences is a fire. The difference is not in the wanting. The difference is in who is holding the reins.</p>
+
+<h2>Krodha: The Fire That Burns the Archer</h2>
+<p>If Kama is the seed, Krodha is the storm. Anger is the second enemy, and the Bhagavad Gita traces its origins with clinical precision. In Chapter 2, Verses 62 and 63, Krishna tells Arjuna that repeated thinking about an object creates attachment. Attachment breeds desire. Desire, when obstructed, ignites anger. And anger leads to delusion, which leads to the loss of memory, which leads to the destruction of wisdom. It is a chain reaction. One unresolved thought becomes a collapsed empire of judgment.</p>
+<p>The Mahabharata illustrates this through Ashwatthama. After the death of Dronacharya, grief curdled into revenge. In the darkness of night, after the war had formally ended, Ashwatthama attacked the Pandava camp and killed Draupadi's five sons. It was not a warrior's act. It was a man burning in the furnace of his own rage. That single act deepened a tragedy that no victory could justify.</p>
+<p>Anger, in itself, is not evil. There are moments when rising against injustice demands a kind of righteous fire. But the line between expressing anger and being possessed by it is thin. When anger becomes the master of decisions, even a wise person acts like a fool.</p>
+
+<h2>Lobha: The Hunger Without a Bottom</h2>
+<p>The third enemy is Lobha, or greed. Greed is not the simple desire for more. It is the desire for more that has no end, no limit, and no regard for the rights of others. It is the hunger that grows while being fed.</p>
+<p>Duryodhana is the textbook example. As the prince of Hastinapur, he had power, respect, and luxury. But the prosperity of the Pandavas filled him with bitterness. His famous declaration that he would not give the Pandavas even a piece of land equal to the tip of a needle reveals the anatomy of greed. The problem was not that he lacked resources. The problem was that he could not tolerate anyone else having a share. Greed in its deepest form is not about what you have. It is about what you cannot stand someone else having.</p>
+<p>Ambition and greed look similar from the outside. Both involve striving. But ambition respects boundaries and finds contentment in earned gains. Greed corrodes contentment and turns every achievement into a staging ground for the next comparison. The question to ask is simple: did I really need this, or did I simply need to be ahead of someone else?</p>
+
+<h2>Moha: The Attachment That Pretends to Be Love</h2>
+<p>The fourth enemy is Moha, usually translated as attachment or delusion. It is not love. Love wishes for the growth and goodness of the beloved. Attachment clings to the beloved even when the beloved is wrong. It confuses loyalty with truth.</p>
+<p>Dhritarashtra embodies this confusion. He was the king, the elder, the one who should have protected the family. He loved his son Duryodhana. But that love turned into Moha when he refused to correct his son's wrongdoings. He knew the Pandavas were being treated unfairly. He knew Duryodhana's actions were leading the family toward ruin. But he remained silent. His attachment served as a blindfold. And the destruction that followed claimed not just his son, but an entire dynasty.</p>
+<p>This is the quiet danger of Moha. It rarely announces itself. It whispers that protecting someone means shielding them from consequences. But consequences are not the enemy. They are the teacher. Love that rescues a person from every fallout of their choices eventually makes them weaker, not stronger.</p>
+
+<h2>Madha: The Ego's Blindfold</h2>
+<p>The fifth enemy is Madha, or arrogance. It is the belief that one's power, wealth, knowledge, or position makes one superior to others. It is self-confidence that has forgotten its limits.</p>
+<p>The Puranas give us Hiranyakashyapu. Through severe penance, he obtained boons that made him almost invincible. But invincibility is a dangerous gift for a mind that cannot handle it. He began to consider himself supreme. He demanded that no one worship anyone else. When his own son Prahlada refused to stop worshipping Vishnu, Hiranyakashyapu tried to destroy him. In the end, Narasimha appeared, and the ego that had grown too large collapsed under its own weight.</p>
+<p>Self-confidence and ego are different species. Self-confidence recognizes strength while staying open to correction. Ego cannot tolerate correction because correction threatens the identity it has built. When someone criticizes you, do you examine the criticism or do you simply become angry that someone dared to challenge you? That reaction is the tell.</p>
+
+<h2>Matsarya: The Poison of Comparison</h2>
+<p>The sixth enemy is Matsarya, or jealousy. It is more than wanting what someone else has. It is the feeling that the other person should not have it either. It is resentment dressed as competition.</p>
+<p>Duryodhana appears here again, and his recurrence is instructive. The same character who was consumed by greed was simultaneously burning with jealousy. When he saw the Pandavas prospering and the grandeur of the Mayasabha, he did not feel inspired. He felt injured. That injury turned into a desire to harm. Jealousy is unique among the six enemies because it expends enormous energy while producing nothing. It does not build. It only tears down.</p>
+<p>The test is immediate. When a friend succeeds, when a colleague is promoted, when someone who studied alongside you scores better, what is the first thought? If the thought is "I can learn from this," that is healthy. If the thought is "why did they get it and not me," that is Matsarya. The first thought creates a student. The second creates a saboteur.</p>
+
+<h2>The Six Enemies at a Glance</h2>
+<table>
+<thead>
+<tr>
+<th>Enemy</th>
+<th>Meaning</th>
+<th>Scriptural Example</th>
+<th>Core Question</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kama</td>
+<td>Unchecked desire</td>
+<td>Ravana in the Ramayana</td>
+<td>Has my want silenced my wisdom?</td>
+</tr>
+<tr>
+<td>Krodha</td>
+<td>Uncontrolled anger</td>
+<td>Ashwatthama in the Mahabharata</td>
+<td>Is my anger making decisions for me?</td>
+</tr>
+<tr>
+<td>Lobha</td>
+<td>Limitless greed</td>
+<td>Duryodhana in the Mahabharata</td>
+<td>Do I resent another's share?</td>
+</tr>
+<tr>
+<td>Moha</td>
+<td>Clinging attachment</td>
+<td>Dhritarashtra in the Mahabharata</td>
+<td>Am I defending wrong to protect someone?</td>
+</tr>
+<tr>
+<td>Madha</td>
+<td>Arrogant pride</td>
+<td>Hiranyakashyapu in the Puranas</td>
+<td>Have I confused confidence with superiority?</td>
+</tr>
+<tr>
+<td>Matsarya</td>
+<td>Jealous comparison</td>
+<td>Duryodhana in the Mahabharata</td>
+<td>Am I focused on my progress or their downfall?</td>
+</tr>
+</tbody>
+</table>
+
+<h2>Mastery, Not Suppression</h2>
+<p>After studying these six enemies, a natural question arises. Must a person eliminate all desire, all emotion, all attachment to live wisely? The scriptures do not ask for a life of emotional emptiness. They ask for a life of emotional mastery. The goal of the Shadripu is not to become a stone. The goal is to become a person who can feel deeply without being ruled by those feelings.</p>
+<p>Krishna does not tell Arjuna to stop feeling. He tells him to act from dharma, not from the turbulence of the mind. Wisdom, in the Gita's framework, is not the absence of emotion. It is the capacity to hold emotion and still choose rightly. And that capacity is built through self-awareness.</p>
+<p>The next time anger rises, pause. The next time desire pulls, pause. The next time jealousy whispers, pause. Ask yourself one simple question: am I choosing from wisdom right now, or is something inside me choosing on my behalf? In life, not every battle is meant to defeat another person. Some battles are won only when a person first understands himself. That is the deepest teaching of the Shadripu. Every emotion is not an enemy. But any emotion, left unexamined, can become one.</p>
+<p>See you on the next reflection. Jai Shri Krishna.</p>
+</div>
+<!-- post-navigation:footer:start -->
+<div class="postNavigation"><a class="customLink" href="https://survival8.blogspot.com/2026/12/when-strategy-outgrows-morality-krishna.html" target="_blank" rel="noopener noreferrer">&laquo; Previous</a> &nbsp;&nbsp; <a class="customLink" href="https://survival8.blogspot.com/2026/12/krishna-or-buddha-two-roads-from-same.html" target="_blank" rel="noopener noreferrer">Next &raquo;</a></div>
+<!-- post-navigation:footer:end -->

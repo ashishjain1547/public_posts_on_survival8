@@ -1,0 +1,406 @@
+<head>
+    <script crossorigin="anonymous" integrity="sha256-hwg4gsxgFZhOsEEamdOYGBf13FyQuiTwlAQgxVSNgt4="
+        src="https://code.jquery.com/jquery-3.2.1.min.js"></script>
+
+    <!-- Google AdSense Using Machine Learning Code -->
+    <script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+    <script>
+        (adsbygoogle = window.adsbygoogle || []).push({
+            google_ad_client: "ca-pub-3071098372371409",
+            enable_page_level_ads: true
+        });
+    </script>
+
+    <script>
+        $(document).ready(function () {
+                $.ajax({
+                        url: "https://raw.githubusercontent.com/ashishjain1547/bookSummariesAndReviews/main/links_to_book_clubs.json",
+                        success: function (result) {
+                                let grouplink = JSON.parse(result)['current book club'];
+                                $("#customWhatsAppGroupLinkWrapper").html(
+                                        `
+                <h2 class="custom_link_h2"><a href="${grouplink}" target="_blank"> 
+                    <span>Join us on:</span>
+                    <span class="customLink"><i class="fa fa-whatsapp"></i> Whatsapp </span>
+                    </a>
+                </h2>
+                `
+                                );
+                        }
+                });
+        });
+    </script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <style>
+         /* ========== BLOGGER LEVEL STYLES ========== */
+        .post-body {
+            font-size: 16px;
+        }
+
+        .main-inner .column-center-inner { padding: 0px; }
+
+        .main-inner .column-center-inner .section { margin: 5px; }
+
+        .content-inner { padding: 0; }
+
+
+        pre {
+            white-space: pre-wrap;
+            white-space: -moz-pre-wrap;
+            white-space: -pre-wrap;
+            white-space: -o-pre-wrap;
+            word-wrap: break-word;
+        }
+
+        .customLink {
+            background-color: #4CAF50;
+            border: none;
+            color: white !important;
+            padding: 8px 13px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 14px;
+            margin: 4px 2px;
+            cursor: pointer;
+        }
+
+        .customLink:hover {
+            text-decoration: none;
+        }
+
+        div.code-block-decoration.footer {
+            display: none;
+        }
+
+        button.export-sheets-button-wrapper {
+            display: none;
+        }
+    </style>
+
+    <style>
+        .custom_link_h2 a {
+            color: black;
+            text-decoration: none;
+            text-align: center;
+        }
+
+        .custom_link_h2 a:hover {
+            color: black;
+        }
+
+        .custom_link_h2 a:active {
+            color: black;
+        }
+
+        .custom_link_h2 span {
+            translate: 0px -5px;
+            display: inline-block;
+        }
+
+        .custom_link_h2 img {
+            width: 100px;
+            padding: 0px;
+            border: none;
+            box-shadow: none;
+        }
+    </style>
+    <style>
+        .customul {
+            list-style: none;
+        }
+
+        [aria-hidden='true'] {
+            display: none;
+        }
+
+        .custom_iframe {
+            width: 100%;
+            height: 305px;
+        }
+
+        div.customOuterWrapper i.ib {
+            color: #58a6ff;
+        }
+
+        div.customOuterWrapper i.ig {
+            color: #3fb950;
+        }
+
+        div.customOuterWrapper .customTable td {
+            padding: 2px;
+        }
+
+        div.customOuterWrapper ol {
+            display: block;
+            list-style-type: decimal;
+            margin-block-start: 0em;
+            margin-block-end: 0em;
+            padding-inline-start: 18px;
+            unicode-bidi: isolate;
+        }
+
+        div.customOuterWrapper ol li p {
+            padding: 0px;
+            margin: 0px;
+            display: inline;
+        }
+
+        /* ========== DARK THEME — Blog Content Wrapper ========== */
+        div.customOuterWrapper {
+            background-color: #0d1117;
+            color: #c9d1d9;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            border-radius: 10px;
+            line-height: 1.85;
+            margin: 0 auto;
+            padding: 1px 20px; 
+        }
+
+        div.customOuterWrapper h1 {
+            color: #f0c040;
+            font-size: 1.9rem;
+            border-bottom: 2px solid #30363d;
+            padding-bottom: 0.5rem;
+            margin-top: 1.5rem;
+        }
+        div.customOuterWrapper h2 {
+            color: #e3b341;
+            font-size: 1.4rem;
+            margin-top: 1.8rem;
+        }
+        div.customOuterWrapper h3,
+        div.customOuterWrapper h4 {
+            color: #d4a72c;
+        }
+
+        div.customOuterWrapper p {
+            margin: 1rem 0;
+        }
+
+        div.customOuterWrapper a {
+            color: #58a6ff;
+            text-decoration: none;
+        }
+        div.customOuterWrapper a:hover {
+            text-decoration: underline;
+        }
+
+        div.customOuterWrapper strong,
+        div.customOuterWrapper b {
+            color: #f0c040;padding: 2rem 2.5rem;
+        }
+
+        div.customOuterWrapper ul {
+            padding-left: 1.5rem;
+            margin: 0.8rem 0;
+        }
+        div.customOuterWrapper li {
+            margin: 0.4rem 0;
+        }
+
+        div.customOuterWrapper blockquote {
+            border-left: 4px solid #f0c040;
+            margin: 1.2rem 0;
+            padding: 0.6rem 1.2rem;
+            background: #161b22;
+            border-radius: 0 6px 6px 0;
+            font-style: italic;
+        }
+
+        /* ---- Table Styles ---- */
+        div.customOuterWrapper table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 1.2rem 0;
+            font-size: 0.95rem;
+        }
+        div.customOuterWrapper thead {
+            background-color: #1a2332;
+        }
+        div.customOuterWrapper th {
+            color: #f0c040;
+            padding: 10px 12px;
+            text-align: left;
+            border-bottom: 2px solid #30363d;
+        }
+        div.customOuterWrapper td {
+            padding: 8px 12px;
+            border-bottom: 1px solid #21262d;
+        }
+        div.customOuterWrapper tr:hover {
+            background-color: #161b22;
+        }
+
+        /* ---- Video embed ---- */
+        div.video-embed {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        /* ========== RESPONSIVE ========== */
+        @media (max-width: 768px) {
+            div.customOuterWrapper {
+                font-size: 14px;
+                border-radius: 4px;
+            }
+            div.customOuterWrapper h1 {
+                font-size: 1.5rem;
+            }
+            div.customOuterWrapper h2 {
+                font-size: 1.2rem;
+            }
+            .custom_iframe {
+                height: 220px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            div.customOuterWrapper {
+                padding: 0.8rem;
+                font-size: 13px;
+            }
+            div.customOuterWrapper h1 {
+                font-size: 1.3rem;
+            }
+            div.customOuterWrapper h2 {
+                font-size: 1.1rem;
+            }
+            .custom_iframe {
+                height: 180px;
+            }
+        }
+    </style>
+
+</head>
+
+<div id="customWhatsAppGroupLinkWrapper"></div>
+
+
+
+<div class="customOuterWrapper">
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/sjR965dVX3A" frameborder="0" allowfullscreen></iframe>
+    <article>
+        
+            <h1>The 7 Principles of Success From Chanakya That Can Change Your Fate</h1>
+            <p>Ancient wisdom has a way of cutting through modern noise. The ancient Indian strategist and teacher Chanakya, in his famous work Chanakya Neeti, did not offer vague motivational slogans. He gave direct, practical principles for building a life that works. At the center of his teaching is a simple story about a lazy farmer named Ramlal, and from that story he draws seven principles of success. These principles still hit hard today because they attack the exact habits that quietly destroy ambition.</p>
+        </header>
+
+        <section>
+            <h2>The Story of Ramlal: A Warning About Waiting for Luck</h2>
+            <p>Ramlal was a farmer who believed he did not need to work every day. He would return home, lie down on his sofa, and say to himself, "What is the need to go to the fields every day? It will rain, the sun will shine, and the crop will grow on its own."</p>
+            <p>Days went by. Neighboring farmers went to their fields every day. They fertilized the soil, watered the crops, and protected them from insects. Ramlal sat at the village square, drank tea, chatted, and told stories. His favorite line was, "What happens with hard work? If it is written in destiny, you will get it."</p>
+            <p>One month passed. Two months passed. Grass grew wild in his field. Insects multiplied. The crops weakened. Ramlal occasionally looked at the field, but he always thought, "I will go tomorrow. I am tired today." Finally, at harvest time, Ramlal was stunned. Where there should have been green crops, there were dried stalks and ruined plants. He got some grain, but so little that it was not worth selling. Debt increased. The family went hungry. Ramlal regretted everything. If he had watered the field on time, if he had put manure, the warehouse would have been full. Laziness had ruined everything.</p>
+            <p>Chanakya used this story to teach Chandragupta a hard truth: success never comes from waiting. It comes from deliberate effort, clarity, and discipline. From that lesson, he laid out seven principles.</p>
+        </section>
+
+        <section>
+            <h2>The Seven Principles at a Glance</h2>
+            <table>
+                <caption>Seven principles inspired by Chanakya Neeti</caption>
+                <thead>
+                    <tr>
+                        <th>Number</th>
+                        <th>Principle</th>
+                        <th>What it demands</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Focus on yourself, not others</td>
+                        <td>Stop comparing and obsessing over other people's lives</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Make a clear and firm goal</td>
+                        <td>Define exactly what you want and commit to it</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Have faith in yourself and fight bravely</td>
+                        <td>Face problems without losing hope</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Never stop learning</td>
+                        <td>Learn from books, people, and your own mistakes</td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Discipline and hard work</td>
+                        <td>Pay the price for success with consistent effort</td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td>Never sit idle</td>
+                        <td>Avoid useless rest and wasted free time</td>
+                    </tr>
+                    <tr>
+                        <td>7</td>
+                        <td>Turn idle time into positive action</td>
+                        <td>Channel free moments into learning, creativity, and progress</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>Principle 1: Focus on Yourself, Not on Others</h2>
+            <blockquote>"The person who gets less involved in other people's lives gets more clarity in his life." - Chanakya Neeti</blockquote>
+            <p>Chanakya's first principle is brutally simple. The person who thinks too much about others puts his mind in a maze. He asks, "Why is that person ahead of me? How did he do this? Why didn't I think of that?" These thoughts tire the mind. They never allow the mind to rest. When the mind is not calm, you cannot focus fully on your own goal. That fatigue makes you weak and pulls you away from your path.</p>
+            <p>If you really want to succeed, take a vow to think less about other people's lives. Who is doing what, who is saying what, who has reached where - none of this is important for your progress. What matters is your goal, your work, and your own improvement. When you focus on yourself, your mind becomes calm and your strength increases. Clarity is the key that takes you to your goal.</p>
+        </section>
+
+        <section>
+            <h2>Principle 2: Make a Clear and Firm Goal</h2>
+            <p>To walk on the path of success, you need a clear and firm goal. Chanakya compared life without a goal to a ship wandering in the sea, clashing with unknown shores. A real goal is not a dream you see while sleeping at night. It is a vision that gives meaning to every moment of your waking life.</p>
+            <p>Ask yourself three questions: What do I want? Why is it important to me? How much time and energy can I give it? The answers turn a vague wish into a deep commitment. The biggest mistake is trying to run in many directions at the same time. One day you think you should do one thing, the next day something new, and the day after you chase a third idea. That distraction takes you nowhere. Once you choose a goal, make it your priority. Do not ask too many questions. Do not get lost. Stay focused, and the goal will lead you to success.</p>
+        </section>
+
+        <section>
+            <h2>Principle 3: Have Faith in Yourself and Fight Bravely</h2>
+            <blockquote>"A warrior is not the one who only wins, but the one who fights to the end." - Chanakya Neeti</blockquote>
+            <p>Chanakya told Chandragupta that unhappiness will come, but you should not be afraid of it. Every problem is a teacher. When Chanakya and Chandragupta started their first revolt against the Nand dynasty, they lost. Their small army was scattered. But Chanakya did not give up. He explained that the defeat was a mirror to reveal their weaknesses. They made a new strategy, united local communities, and eventually overthrew the Nand dynasty to establish the Maurya empire.</p>
+            <p>Self-confidence is the fire that still burns when the path becomes difficult. Without it, firmness is incomplete. Life is a battlefield, and the biggest enemy is a distracted, doubting mind. When you have faith in yourself, you can face any defeat, learn from it, and fight again.</p>
+        </section>
+
+        <section>
+            <h2>Principle 4: Never Stop Learning</h2>
+            <p>Life is an endless journey, and the biggest secret of success in that journey is continuous learning. The day you stop learning, your development stops. Every morning is a new opportunity to learn something new and make yourself better. Learning comes from three main sources: books, people, and mistakes.</p>
+            <p>Books are not just a storehouse of knowledge. They give you the experiences and perspectives of people you may never meet. People are moving universities. Every person has something to teach, whether it is a coworker's time management, a friend's positive thinking, or a stranger's small story. Your own mistakes are also teachers. When you analyze what went wrong, you turn failure into a lesson. Learn from all three, every single day.</p>
+        </section>
+
+        <section>
+            <h2>Principle 5: Discipline and Hard Work</h2>
+            <blockquote>"Discipline is the rope that pulls you to your goal." - Chanakya Neeti</blockquote>
+            <p>There is no shortcut to hard work. Success demands a price, and that price is sweat. Hard work is not just physical effort. It includes mental, emotional, and intellectual effort. A writer improving a story day and night, an athlete training when no one is watching, a student revisiting a difficult concept until it becomes clear - these are all forms of hard work. Discipline organizes your thoughts, reminds you of your goals, and starts your day with positive energy.</p>
+            <p>Ramlal did not lack land or seeds. He lacked discipline. He waited for destiny while his neighbors worked. If he had shown up every day, his warehouse would have been full. The same rule applies to every craft, career, and relationship. Discipline turns potential into progress.</p>
+        </section>
+
+        <section>
+            <h2>Principle 6: Never Sit Idle</h2>
+            <p>Idle time is not empty time. Chanakya taught that a person is never truly empty. The mind always thinks something, even when we sleep we dream. So the question is not whether your mind will be active, but whether you will direct that activity toward something useful. If you sit idle, your mind will drift toward worries, comparison, and negativity.</p>
+            <p>When you get free time, do not waste it on purposeless sleeping or endless distractions. Learn something. Improve a skill. Work on what you like. Life is a priceless gift, and time is its most precious jewel. Every moment carries the possibility of doing something meaningful. The principle of never sitting idle teaches you to use free time for creativity and progress instead of wasting it.</p>
+        </section>
+
+        <section>
+            <h2>Principle 7: Turn Idle Time Into Positive Action</h2>
+            <p>The seventh principle is the natural result of the first six. If sitting idle disappoints you and feeds negativity, the antidote is to invest that same time in a positive activity. Instead of worrying about what might go wrong, learn a new skill, plan your next step, or improve your current craft. When your attention moves toward creativity, it automatically moves away from negativity.</p>
+            <p>Chanakya's advice is practical: if you have an hour free, learn something new in that hour. You make yourself better. If you go for a walk, observe nature, make plans for the future, and live your dreams in your imagination. That fills the mind with positive energy. Positive action is not about staying busy for the sake of busyness. It is about replacing empty moments with intentional progress.</p>
+        </section>
+
+        <section>
+            <h2>What Changes When You Apply These Principles</h2>
+            <p>These seven principles are not complicated. They demand no special talent or wealth. They only require a decision: to stop waiting, to stop comparing, and to start doing. The story of Ramlal ends in regret because he chose comfort today over the future. The story of Chandragupta ends in empire because he chose discipline, learning, and self-belief even after defeat.</p>
+            <p>The same choice sits in front of every person. You can lie down and wait for destiny, or you can follow Chanakya's seven principles and build the life you want. One path leads to dried fields and debt. The other leads to a full warehouse. The principles have not changed in two thousand years. Only the names of the fields are different.</p>
+        </section>
+
+        <footer>
+            <p>This article draws on the ancient wisdom of Chanakya Neeti and the story of Ramlal as a teaching tool for modern success.</p>
+        </footer>
+    </article>
+</div>

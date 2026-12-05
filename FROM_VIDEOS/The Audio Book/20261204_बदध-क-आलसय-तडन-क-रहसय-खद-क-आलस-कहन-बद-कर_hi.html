@@ -1,0 +1,389 @@
+<head>
+    <script crossorigin="anonymous" integrity="sha256-hwg4gsxgFZhOsEEamdOYGBf13FyQuiTwlAQgxVSNgt4="
+        src="https://code.jquery.com/jquery-3.2.1.min.js"></script>
+
+    <!-- Google AdSense Using Machine Learning Code -->
+    <script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+    <script>
+        (adsbygoogle = window.adsbygoogle || []).push({
+            google_ad_client: "ca-pub-3071098372371409",
+            enable_page_level_ads: true
+        });
+    </script>
+
+    <script>
+        $(document).ready(function () {
+                $.ajax({
+                        url: "https://raw.githubusercontent.com/ashishjain1547/bookSummariesAndReviews/main/links_to_book_clubs.json",
+                        success: function (result) {
+                                let grouplink = JSON.parse(result)['current book club'];
+                                $("#customWhatsAppGroupLinkWrapper").html(
+                                        `
+                <h2 class="custom_link_h2"><a href="${grouplink}" target="_blank"> 
+                    <span>Join us on:</span>
+                    <span class="customLink"><i class="fa fa-whatsapp"></i> Whatsapp </span>
+                    </a>
+                </h2>
+                `
+                                );
+                        }
+                });
+        });
+    </script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <style>
+         /* ========== BLOGGER LEVEL STYLES ========== */
+        .post-body {
+            font-size: 16px;
+        }
+
+        .main-inner .column-center-inner { padding: 0px; }
+
+        .main-inner .column-center-inner .section { margin: 5px; }
+
+        .content-inner { padding: 0; }
+
+
+        pre {
+            white-space: pre-wrap;
+            white-space: -moz-pre-wrap;
+            white-space: -pre-wrap;
+            white-space: -o-pre-wrap;
+            word-wrap: break-word;
+        }
+
+        .customLink {
+            background-color: #4CAF50;
+            border: none;
+            color: white !important;
+            padding: 8px 13px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 14px;
+            margin: 4px 2px;
+            cursor: pointer;
+        }
+
+        .customLink:hover {
+            text-decoration: none;
+        }
+
+        div.code-block-decoration.footer {
+            display: none;
+        }
+
+        button.export-sheets-button-wrapper {
+            display: none;
+        }
+    </style>
+
+    <style>
+        .custom_link_h2 a {
+            color: black;
+            text-decoration: none;
+            text-align: center;
+        }
+
+        .custom_link_h2 a:hover {
+            color: black;
+        }
+
+        .custom_link_h2 a:active {
+            color: black;
+        }
+
+        .custom_link_h2 span {
+            translate: 0px -5px;
+            display: inline-block;
+        }
+
+        .custom_link_h2 img {
+            width: 100px;
+            padding: 0px;
+            border: none;
+            box-shadow: none;
+        }
+    </style>
+    <style>
+        .customul {
+            list-style: none;
+        }
+
+        [aria-hidden='true'] {
+            display: none;
+        }
+
+        .custom_iframe {
+            width: 100%;
+            height: 305px;
+        }
+
+        div.customOuterWrapper i.ib {
+            color: #58a6ff;
+        }
+
+        div.customOuterWrapper i.ig {
+            color: #3fb950;
+        }
+
+        div.customOuterWrapper .customTable td {
+            padding: 2px;
+        }
+
+        div.customOuterWrapper ol {
+            display: block;
+            list-style-type: decimal;
+            margin-block-start: 0em;
+            margin-block-end: 0em;
+            padding-inline-start: 18px;
+            unicode-bidi: isolate;
+        }
+
+        div.customOuterWrapper ol li p {
+            padding: 0px;
+            margin: 0px;
+            display: inline;
+        }
+
+        /* ========== DARK THEME — Blog Content Wrapper ========== */
+        div.customOuterWrapper {
+            background-color: #0d1117;
+            color: #c9d1d9;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            border-radius: 10px;
+            line-height: 1.85;
+            margin: 0 auto;
+            padding: 1px 20px; 
+        }
+
+        div.customOuterWrapper h1 {
+            color: #f0c040;
+            font-size: 1.9rem;
+            border-bottom: 2px solid #30363d;
+            padding-bottom: 0.5rem;
+            margin-top: 1.5rem;
+        }
+        div.customOuterWrapper h2 {
+            color: #e3b341;
+            font-size: 1.4rem;
+            margin-top: 1.8rem;
+        }
+        div.customOuterWrapper h3,
+        div.customOuterWrapper h4 {
+            color: #d4a72c;
+        }
+
+        div.customOuterWrapper p {
+            margin: 1rem 0;
+        }
+
+        div.customOuterWrapper a {
+            color: #58a6ff;
+            text-decoration: none;
+        }
+        div.customOuterWrapper a:hover {
+            text-decoration: underline;
+        }
+
+        div.customOuterWrapper strong,
+        div.customOuterWrapper b {
+            color: #f0c040;padding: 2rem 2.5rem;
+        }
+
+        div.customOuterWrapper ul {
+            padding-left: 1.5rem;
+            margin: 0.8rem 0;
+        }
+        div.customOuterWrapper li {
+            margin: 0.4rem 0;
+        }
+
+        div.customOuterWrapper blockquote {
+            border-left: 4px solid #f0c040;
+            margin: 1.2rem 0;
+            padding: 0.6rem 1.2rem;
+            background: #161b22;
+            border-radius: 0 6px 6px 0;
+            font-style: italic;
+        }
+
+        /* ---- Table Styles ---- */
+        div.customOuterWrapper table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 1.2rem 0;
+            font-size: 0.95rem;
+        }
+        div.customOuterWrapper thead {
+            background-color: #1a2332;
+        }
+        div.customOuterWrapper th {
+            color: #f0c040;
+            padding: 10px 12px;
+            text-align: left;
+            border-bottom: 2px solid #30363d;
+        }
+        div.customOuterWrapper td {
+            padding: 8px 12px;
+            border-bottom: 1px solid #21262d;
+        }
+        div.customOuterWrapper tr:hover {
+            background-color: #161b22;
+        }
+
+        /* ---- Video embed ---- */
+        div.video-embed {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        /* ========== RESPONSIVE ========== */
+        @media (max-width: 768px) {
+            div.customOuterWrapper {
+                font-size: 14px;
+                border-radius: 4px;
+            }
+            div.customOuterWrapper h1 {
+                font-size: 1.5rem;
+            }
+            div.customOuterWrapper h2 {
+                font-size: 1.2rem;
+            }
+            .custom_iframe {
+                height: 220px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            div.customOuterWrapper {
+                padding: 0.8rem;
+                font-size: 13px;
+            }
+            div.customOuterWrapper h1 {
+                font-size: 1.3rem;
+            }
+            div.customOuterWrapper h2 {
+                font-size: 1.1rem;
+            }
+            .custom_iframe {
+                height: 180px;
+            }
+        }
+    </style>
+
+</head>
+
+<div id="customWhatsAppGroupLinkWrapper"></div>
+
+
+
+<div class="customOuterWrapper">
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/aYddWaOoRVg" frameborder="0" allowfullscreen></iframe>
+    <h1>बुद्ध का आलस्य तोड़ने का रहस्य: खुद को आलसी कहना बंद करें</h1>
+
+    <p>कुछ लोग हर दिन बिना रुके अपने सपनों की ओर बढ़ते हैं, और कुछ लोग हर सुबह एक नया वादा करते हैं कि कल से मेहनत शुरू करेंगे। लेकिन वह कल कभी नहीं आता। अगर आप भी काम शुरू करने से पहले ही थक जाते हैं, अगर सपने बड़े हैं लेकिन शरीर उठने को तैयार नहीं है, तो अगले कुछ मिनटों में आपकी सोच बदल सकती है। यह लेख आलस्य की उस जड़ को खोलता है जो अक्सर दिखती नहीं।</p>
+
+    <p>आलस्य को लेकर हमारी समझ अक्सर अधूरी रहती है। हम मानते हैं कि आलस्य कोई बीमारी है या चरित्र का स्थायी दोष। लेकिन गौतम बुद्ध से जुड़ी एक प्रचलित कथा इस धारणा को पूरी तरह बदल देती है।</p>
+
+    <h2>जब एक थका हुआ व्यक्ति बुद्ध के पास पहुंचा</h2>
+
+    <p>बौद्ध साहित्य में प्रचलित एक कथा के अनुसार, एक बार एक व्यक्ति भगवान गौतम बुद्ध के पास आया। उसका चेहरा उदास था और आंखों में पछतावा था। उसने कहा, "प्रभु, मैंने अपना जीवन गंवा दिया। मैं बहुत कुछ करना चाहता हूं, लेकिन हर बार मेरा आलस्य मुझे रोक देता है। मैं किताबें खरीदता हूं लेकिन पढ़ नहीं पाता। लक्ष्य बनाता हूं लेकिन शुरुआत नहीं कर पाता। बदलना चाहता हूं लेकिन हर बार हार जाता हूं।"</p>
+
+    <p>बुद्ध कुछ पल चुप रहे। फिर मुस्कुराकर पूछा, "तुम्हें कैसे पता कि तुम आलसी हो?" उस व्यक्ति ने उत्तर दिया, "सब कहते हैं: माता-पिता, दोस्त, और मैं भी खुद से कहता हूं कि मैं आलसी हूं।"</p>
+
+    <p>बुद्ध ने कहा, "यही तुम्हारी सबसे बड़ी भूल है। तुम आलसी नहीं हो, तुमने बस खुद को आलसी मान लिया है।"</p>
+
+    <h2>पहचान ही आदतों की जननी है</h2>
+
+    <p>बुद्ध के इस उत्तर में एक गहरी सच्चाई छिपी है। जब कोई व्यक्ति बार-बार खुद से कहता है, "मैं नहीं कर सकता" या "मैं आलसी हूं", तो मन उस बात को सच मानने लगता है। धीरे-धीरे यह विश्वास उसकी पहचान बन जाता है। और पहचान हमेशा आदतों को जन्म देती है।</p>
+
+    <blockquote>बुद्ध वचन है: "तुम वही बनते हो जो तुम हर दिन अपने बारे में सोचते हो।"</blockquote>
+
+    <p>यही कारण है कि आलस्य से लड़ने का पहला कदम कोई टाइम टेबल नहीं, बल्कि अपनी पहचान को बदलना है।</p>
+
+    <h2>मन आराम चाहता है, आत्मा आगे बढ़ना चाहती है</h2>
+
+    <p>उस व्यक्ति ने हैरानी से पूछा, "अगर मैं आलसी नहीं हूं, तो हर बार काम से भागता क्यों हूं?" बुद्ध ने समझाया, "क्योंकि तुम्हारा मन आराम चाहता है, लेकिन तुम्हारी आत्मा आगे बढ़ना चाहती है। जब तक मन पर नियंत्रण नहीं होगा, जीवन पर नियंत्रण नहीं होगा।"</p>
+
+    <p>यह अंतर समझना जरूरी है। आलस्य कोई स्थायी गुण नहीं, बल्कि मन की एक आदत है। आदत बदली जा सकती है। बुद्ध ने इसके लिए जो सूत्र दिए, वे आज भी उतने ही कारगर हैं।</p>
+
+    <h2>बुद्ध के छह सूत्र: बड़े वादों के बिना बड़ा बदलाव</h2>
+
+    <ol>
+        <li>
+            <h3>छोटा शुरू करें</h3>
+            <p>बुद्ध ने कहा, "लोग पहाड़ों को देखकर डर जाते हैं, लेकिन पहाड़ भी एक-एक कदम से ही पार होते हैं।" अगर रोज एक घंटा पढ़ना मुश्किल है, तो केवल पांच मिनट पढ़ें। अगर रोज दस किलोमीटर दौड़ना कठिन है, तो एक किलोमीटर दौड़ें। मन शुरुआत से नहीं डरता, बड़े बोझ से डरता है।</p>
+        </li>
+        <li>
+            <h3>परिणाम नहीं, प्रक्रिया से प्रेम करें</h3>
+            <p>जो व्यक्ति केवल मंजिल से प्रेम करता है, वह रास्ते में थक जाता है। लेकिन जो यात्रा से प्रेम करता है, वह कभी रुकता नहीं। हर दिन थोड़ा-थोड़ा आगे बढ़ें, क्योंकि छोटी जीत ही बड़ी सफलता की नींव होती है।</p>
+        </li>
+        <li>
+            <h3>अपना परिवेश बदलें</h3>
+            <p>बुद्ध ने कहा, "अगर कमरे में विकर्षण होंगे, तो मन भी भटकेगा। अगर मोबाइल हर समय हाथ में रहेगा, तो किताब हाथ में नहीं आएगी। अगर सोशल मीडिया देर रात तक चालू रहेगा, तो सुबह का अलार्म भी बेअसर हो जाएगा।" सफल लोग पहले अपना वातावरण बदलते हैं, फिर आदतें अपने आप बदलने लगती हैं।</p>
+        </li>
+        <li>
+            <h3>मन की हर बात सच नहीं होती</h3>
+            <p>बुद्ध ने पूछा, "जब तुम्हारा मन कहता है कि आज नहीं, कल करेंगे, तो क्या तुम हर बार उसकी मान लेते हो?" व्यक्ति ने कहा, "हां।" बुद्ध बोले, "यही तुम्हारी हार है। मन एक नटखट बच्चे जैसा है। अगर तुम हर बार उसकी सुनोगे, तो वह कभी बड़ा नहीं होगा। कभी-कभी मन के विरुद्ध जाकर भी सही काम करना पड़ता है।"</p>
+        </li>
+        <li>
+            <h3>अपनी पहचान बदलें</h3>
+            <p>हर सुबह आईने में देखकर यह मत कहें कि "मैं आलसी हूं।" इसके बजाय कहें, "मैं हर दिन थोड़ा बेहतर बन रहा हूं।" पहले विश्वास बदलता है, फिर आदतें बदलती हैं, और अंत में पूरा जीवन बदल जाता है।</p>
+        </li>
+        <li>
+            <h3>छोटे कदमों को जारी रखें</h3>
+            <p>कहानी के अंत में उस व्यक्ति ने फैसला किया कि वह अब मन का गुलाम नहीं बनेगा। उसने बड़े वादे नहीं किए, बस छोटे कदम उठाना शुरू कर दिया। यही निरंतरता उसे बदलाव तक ले गई।</p>
+        </li>
+    </ol>
+
+    <h2>पुरानी पहचान और नई पहचान: एक तुलना</h2>
+
+    <p>बदलाव को और साफ देखने के लिए नीचे दी गई तालिका मदद करती है:</p>
+
+    <table>
+        <thead>
+            <tr>
+                <th>पुरानी पहचान</th>
+                <th>नई पहचान</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>मैं आलसी हूं</td>
+                <td>मैं छोटे कदम उठाता हूं</td>
+            </tr>
+            <tr>
+                <td>मुझसे नहीं होगा</td>
+                <td>मैं पांच मिनट से शुरू कर सकता हूं</td>
+            </tr>
+            <tr>
+                <td>परिणाम तुरंत चाहिए</td>
+                <td>मैं प्रक्रिया से जुड़ता हूं</td>
+            </tr>
+            <tr>
+                <td>मन कहे तो टाल दो</td>
+                <td>मैं कभी-कभी मन के विरुद्ध भी सही काम करता हूं</td>
+            </tr>
+            <tr>
+                <td>वातावरण जैसा है चलेगा</td>
+                <td>मैं पहले वातावरण बदलता हूं</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>कुछ महीनों बाद: दुनिया वही, इंसान बदला हुआ</h2>
+
+    <p>कुछ महीनों के बाद लोग वही थे, दुनिया वही थी, लेकिन वह व्यक्ति बदल चुका था। क्यों? क्योंकि उसने काम से पहले अपनी सोच बदली थी। यही सबसे बड़ा अंतर है।</p>
+
+    <blockquote>सफलता की शुरुआत किसी बड़े फैसले से नहीं, आज उठाए गए एक छोटे कदम से होती है।</blockquote>
+
+    <h2>आलस्य कोई बीमारी नहीं, आदत है</h2>
+
+    <p>याद रखें, आलस्य कोई बीमारी नहीं है। यह सिर्फ मन की एक आदत है, और आदत बदली जा सकती है। आज खुद से बस एक वादा करें: "मैं परफेक्ट बनने की कोशिश नहीं करूंगा, लेकिन हर दिन पहले से बेहतर जरूर बनूंगा।"</p>
+
+    <p>आपका भविष्य भाग्य से तय नहीं होता, बल्कि आपकी रोज की आदतों से तय होता है। अगर यह विचार आपको छू गया है, तो इसे उन दोस्तों के साथ साझा करें जो अपने सपनों से ज्यादा अपने आलस्य से लड़ रहे हैं।</p>
+</div>
