@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="hi">
+
+<head>
+  <script crossorigin="anonymous" integrity="sha256-hwg4gsxgFZhOsEEamdOYGBf13FyQuiTwlAQgxVSNgt4="
+    src="https://code.jquery.com/jquery-3.2.1.min.js"></script>
+
+  <!-- Google AdSense Using Machine Learning Code -->
+  <script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+  <script>
+    (adsbygoogle = window.adsbygoogle || []).push({
+      google_ad_client: "ca-pub-3071098372371409",
+      enable_page_level_ads: true
+    });
+  </script>
+
+  <script>
+    $(document).ready(function () {
+      $.ajax({
+        url: "https://raw.githubusercontent.com/ashishjain1547/bookSummariesAndReviews/main/links_to_book_clubs.json",
+        success: function (result) {
+          let grouplink = JSON.parse(result)['current book club'];
+          $("#customWhatsAppGroupLinkWrapper").html(
+            `
+                <h2 class="custom_link_h2"><a href="${grouplink}" target="_blank"> 
+                    <span>Join us on:</span>
+                    <span class="customLink"><i class="fa fa-whatsapp"></i> Whatsapp </span>
+                    </a>
+                </h2>
+                `
+          );
+        }
+      });
+    });
+  </script>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+  <style>
+    /* ========== BLOGGER LEVEL STYLES ========== */
+    .post-body {
+      font-size: 16px;
+    }
+
+    .main-inner .column-center-inner {
+      padding: 0px;
+    }
+
+    .main-inner .column-center-inner .section {
+      margin: 5px;
+    }
+
+    .content-inner {
+      padding: 0;
+    }
+
+
+    pre {
+      white-space: pre-wrap;
+      white-space: -moz-pre-wrap;
+      white-space: -pre-wrap;
+      white-space: -o-pre-wrap;
+      word-wrap: break-word;
+    }
+
+    .customLink {
+      background-color: #4CAF50;
+      border: none;
+      color: white !important;
+      padding: 8px 13px;
+      text-align: center;
+      text-decoration: none;
+      display: inline-block;
+      font-size: 14px;
+      margin: 4px 2px;
+      cursor: pointer;
+    }
+
+    .customLink:hover {
+      text-decoration: none;
+    }
+
+    div.code-block-decoration.footer {
+      display: none;
+    }
+
+    button.export-sheets-button-wrapper {
+      display: none;
+    }
+  </style>
+
+  <style>
+    .custom_link_h2 a {
+      color: black;
+      text-decoration: none;
+      text-align: center;
+    }
+
+    .custom_link_h2 a:hover {
+      color: black;
+    }
+
+    .custom_link_h2 a:active {
+      color: black;
+    }
+
+    .custom_link_h2 span {
+      translate: 0px -5px;
+      display: inline-block;
+    }
+
+    .custom_link_h2 img {
+      width: 100px;
+      padding: 0px;
+      border: none;
+      box-shadow: none;
+    }
+  </style>
+  <title>उत्तम क्षमा: क्षमाशीलता की सर्वोच्च कला</title>
+  <style>
+    div.customOuterWrapper {
+      font-family: 'Noto Sans Devanagari', 'Mangal', 'Georgia', serif;
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 40px 28px;
+      background-color: #fcfaf5;
+      color: #2c251d;
+      line-height: 1.82;
+      border: 1px solid #e6dec8;
+      border-radius: 8px;
+      box-shadow: 0 4px 18px rgba(44, 37, 29, 0.06);
+    }
+
+    div.customOuterWrapper .post-header {
+      text-align: center;
+      border-bottom: 2px solid #d4a359;
+      padding-bottom: 24px;
+      margin-bottom: 32px;
+    }
+
+    div.customOuterWrapper .category-tag {
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      color: #8c5319;
+      background-color: #f3e5ce;
+      padding: 5px 14px;
+      border-radius: 20px;
+      margin-bottom: 12px;
+    }
+
+    div.customOuterWrapper h1 {
+      font-size: 32px;
+      line-height: 1.3;
+      color: #3d240c;
+      margin: 8px 0 12px;
+      font-weight: 700;
+    }
+
+    div.customOuterWrapper .subtitle {
+      font-size: 17px;
+      color: #6b5b4b;
+      font-style: italic;
+      margin: 0;
+    }
+
+    div.customOuterWrapper h2 {
+      font-size: 22px;
+      color: #5c330a;
+      margin-top: 34px;
+      margin-bottom: 12px;
+      border-left: 4px solid #d4a359;
+      padding-left: 12px;
+    }
+
+    div.customOuterWrapper p {
+      font-size: 17px;
+      margin-bottom: 18px;
+      color: #2f2821;
+    }
+
+    div.customOuterWrapper .shlok-box {
+      background-color: #f6efe2;
+      border-left: 4px solid #8c5319;
+      padding: 20px 24px;
+      margin: 26px 0;
+      border-radius: 0 6px 6px 0;
+    }
+
+    div.customOuterWrapper .shlok-sanskrit {
+      font-size: 18px;
+      font-weight: 700;
+      color: #4a2808;
+      margin-bottom: 8px;
+      line-height: 1.65;
+    }
+
+    div.customOuterWrapper .shlok-translation {
+      font-size: 15.5px;
+      font-style: italic;
+      color: #4f4337;
+      margin: 0;
+    }
+
+    div.customOuterWrapper .virtues-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+      margin: 22px 0 28px;
+    }
+
+    div.customOuterWrapper .virtue-card {
+      background-color: #ffffff;
+      border: 1px solid #e3d7c1;
+      padding: 12px 15px;
+      border-radius: 6px;
+    }
+
+    div.customOuterWrapper .virtue-card strong {
+      display: block;
+      color: #78420e;
+      font-size: 15.5px;
+      margin-bottom: 3px;
+    }
+
+    div.customOuterWrapper .virtue-card span {
+      font-size: 14.5px;
+      color: #5c5043;
+    }
+
+    div.customOuterWrapper .fable-box {
+      background-color: #fffdf9;
+      border: 1px dashed #c49652;
+      padding: 22px 26px;
+      border-radius: 8px;
+      margin: 28px 0;
+    }
+
+    div.customOuterWrapper .fable-box h3 {
+      margin-top: 0;
+      font-size: 19px;
+      color: #78420e;
+    }
+
+    div.customOuterWrapper .post-footer {
+      margin-top: 36px;
+      padding-top: 20px;
+      border-top: 1px solid #e6dec8;
+      text-align: center;
+      font-size: 15.5px;
+      color: #6b5b4b;
+      font-style: italic;
+    }
+  </style>
+</head>
+
+<body>
+  <div id="customWhatsAppGroupLinkWrapper"></div>
+  <a href="https://survival8.blogspot.com/2026/09/uttam-arjav-or-straightforwardedness.html" class="customLink"
+    target="_blank">Next &raquo;</a> &nbsp;&nbsp;
+  <a href="https://survival8.blogspot.com/2026/12/uttam-kshama-supreme-forgiveness.html" class="customLink"
+    target="_blank">In English</a> &nbsp;&nbsp;
+  <br />
+  <div class="separator" style="clear: both;"><a
+      href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgir8PK1rnEFR-1rsjLtsyVtWaAm3xva-jIAf8ob1NwOk5OmyYX2k43wAISyFIha_15aPF9XdW_XZMLNN5kW1tcYNOwYxMKzA1911ooarZAS4gf9PYrDZDK-Pe7QlQuEqLxh_XKJ6G-mvvW7eN8DPo2udH2tlD0XquWQjla1YppUiyBn0wAYIPSdynCb17d/s580/8-infinite%20-%20scaled.png"
+      style="display: block; padding: 1em 0; text-align: center; "><img alt="" border="0" width="600"
+        data-original-height="580" data-original-width="580"
+        src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgir8PK1rnEFR-1rsjLtsyVtWaAm3xva-jIAf8ob1NwOk5OmyYX2k43wAISyFIha_15aPF9XdW_XZMLNN5kW1tcYNOwYxMKzA1911ooarZAS4gf9PYrDZDK-Pe7QlQuEqLxh_XKJ6G-mvvW7eN8DPo2udH2tlD0XquWQjla1YppUiyBn0wAYIPSdynCb17d/s600/8-infinite%20-%20scaled.png" /></a>
+  </div>
+
+
+  <div class="customOuterWrapper">
+    <header class="post-header">
+      <span class="category-tag">जैन दर्शन और आंतरिक जागरण</span>
+      <h1>उत्तम क्षमा: क्षमाशीलता की सर्वोच्च कला</h1>
+      <p class="subtitle">दसलक्षण धर्म के आधारभूत स्तंभ और वैर त्यागने की शांत शक्ति की खोज</p>
+    </header>
+
+    <p>एक ऐसी दुनिया में जो तुरंत प्रतिक्रिया देने, मन में गाँठ बांधने और प्रतिशोध लेने के लिए आतुर रहती है, प्राचीन जैन
+      परंपरा आत्म-शुद्धि के अपने सबसे पवित्र पर्व, <em>पर्युषण</em> (और <em>दसलक्षण पर्व</em>) की शुरुआत एक अत्यंत
+      क्रांतिकारी आह्वान के साथ करती है: क्षमा। <strong>उत्तम क्षमा</strong>—अर्थात् सर्वोच्च क्षमा—के रूप में जाना जाने
+      वाला यह गुण आध्यात्मिक मुक्ति और मानसिक स्वतंत्रता का प्रवेश द्वार है।</p>
+
+    <h2>उत्तम क्षमा क्या है?</h2>
+    <p>संस्कृत में <em>क्षमा</em> का अर्थ है सहनशीलता, धैर्य या माफ़ कर देना, जबकि <em>उत्तम</em> का अर्थ है सर्वोच्च,
+      सर्वश्रेष्ठ या निस्वार्थ। साधारण क्षमा के विपरीत, जिसमें अक्सर सूक्ष्म शर्तें जुड़ी होती हैं—"यदि तुम माफ़ी
+      मांगोगे तो मैं तुम्हें माफ़ कर दूँगा" या "मैं तुम्हें माफ़ तो करता हूँ, पर कभी भूलूँगा नहीं"—<strong>उत्तम
+        क्षमा</strong> पूर्ण और बिना किसी शर्त के होती है।</p>
+    <p>जैन धर्म उत्तम क्षमा को केवल किसी दूसरे व्यक्ति की गलती को माफ़ करने के रूप में नहीं, बल्कि अपनी ही चेतना से
+      क्रोध के पूर्ण उन्मूलन के रूप में परिभाषित करता है। जैन तत्वमीमांसा के अनुसार, क्रोध उन चार प्रमुख कषायों
+      (विकारों) में से एक है जो आत्मा के साथ कर्म का बंधन करते हैं। जब हम मन में द्वेष पालते हैं, तो हम किसी और को
+      नुकसान पहुँचाने से बहुत पहले अपनी ही शांति को विषाक्त कर लेते हैं। इसलिए, उत्तम क्षमा मूल रूप से आत्म-करुणा का
+      कार्य है: क्रोध के जलते हुए अंगारे को छोड़ देना ताकि हमारे अपने हाथ झुलसना बंद हो जाएं।</p>
+
+    <h2>उत्तम क्षमा पहला धर्म (गुण) क्यों है?</h2>
+    <p><em>दसलक्षण धर्म</em> के दस सार्वभौमिक गुणों में उत्तम क्षमा को जानबूझकर प्रथम स्थान दिया गया है। जैन चिंतन में,
+      क्रोध स्पष्टता के मार्ग में सबसे तीखा और तात्कालिक अवरोध है। जिस प्रकार अशांत जल में चंद्रमा का प्रतिबिंब नहीं दिख
+      सकता, उसी प्रकार एक अशांत और क्रोधित मन सत्य को नहीं देख सकता, विनम्रता का अभ्यास नहीं कर सकता और न ही आत्म-संयम
+      साध सकता है।</p>
+    <p>सबसे पहले क्रोध पर विजय प्राप्त करके, साधक आंतरिक विकास को अवरुद्ध करने वाले भावनात्मक मलवे को साफ़ करता है।
+      क्षमा कठोर अहंकार को कोमल बनाती है, जिससे आगे आने वाले प्रत्येक गुण के पनपने के लिए उपजाऊ भूमि तैयार होती है।
+      उत्तम क्षमा के बिना धर्म केवल दिखावा रह जाता है, और ज्ञान केवल बौद्धिक स्तर तक सीमित रह जाता है।</p>
+
+    <h2>उत्तम क्षमा के बाद क्या आता है?</h2>
+    <p>एक बार जब क्षमा क्रोध को शांत कर देती है, तो नौ अंतर्संबंधित गुणों की एक स्वाभाविक श्रृंखला प्रकट होती है, जो
+      <strong>दसलक्षण धर्म</strong> के दस-सूत्रीय मार्ग को पूर्ण करती है:
+    </p>
+    <div class="virtues-grid">
+      <div class="virtue-card"><strong>२. उत्तम मार्दव</strong><span>सर्वोच्च विनम्रता — मान और अहंकार का
+          विसर्जन।</span></div>
+      <div class="virtue-card"><strong>३. उत्तम आर्जव</strong><span>सर्वोच्च सरलता — बिना किसी छल-कपट के मन, वचन और कर्म
+          की एकरूपता।</span></div>
+      <div class="virtue-card"><strong>४. उत्तम शौच</strong><span>सर्वोच्च संतोष — लोभ और भौतिक लालसा से शुद्धि।</span>
+      </div>
+      <div class="virtue-card"><strong>५. उत्तम सत्य</strong><span>सर्वोच्च सत्य — अहिंसक ईमानदारी के साथ बोलना और
+          जीना।</span></div>
+      <div class="virtue-card"><strong>६. उत्तम संयम</strong><span>सर्वोच्च आत्म-संयम — इंद्रियों और आवेगों पर अनुशासित
+          नियंत्रण।</span></div>
+      <div class="virtue-card"><strong>७. उत्तम तप</strong><span>सर्वोच्च तपस्या — एकाग्रता और साधना के माध्यम से आत्मा
+          की शुद्धि।</span></div>
+      <div class="virtue-card"><strong>८. उत्तम त्याग</strong><span>सर्वोच्च त्याग — अनासक्ति और निस्वार्थ
+          उदारता।</span></div>
+      <div class="virtue-card"><strong>९. उत्तम आकिंचन्य</strong><span>सर्वोच्च अपरिग्रह — यह बोध कि आत्मा का बाहरी
+          वस्तुओं पर कोई स्वामित्व नहीं है।</span></div>
+      <div class="virtue-card"><strong>१०. उत्तम ब्रह्मचर्य</strong><span>सर्वोच्च ब्रह्मचर्य — आत्मा के शुद्ध और आनंदमय
+          स्वभाव में स्थित रहना।</span></div>
+    </div>
+
+    <h2>पवित्र ग्रंथों में प्रतिध्वनि: क्षमा पर श्लोक</h2>
+    <p>क्रोध पर विजय पाने और क्षमा को अपनाने की आध्यात्मिक आवश्यकता भारतीय दार्शनिक परंपराओं में गहराई से गूंजती है। जैन
+      शास्त्रों में, <em>क्षमावाणी</em> के अवसर पर उच्चारित किया जाने वाला यह कालजयी प्राकृत सूत्र सार्वभौमिक मैत्री के
+      सार को दर्शाता है:</p>
+
+    <div class="shlok-box">
+      <p class="shlok-sanskrit">खामेमि सव्व-जीवे, सव्वे जीवा खमंतु मे ।<br>मित्ती मे सव्व-भूएसु, वेरं मज्झं न केणइ ॥</p>
+      <p class="shlok-translation">“मैं सभी जीवों को क्षमा करता हूँ, और सभी जीव मुझे क्षमा करें। सभी प्राणियों के साथ
+        मेरी मित्रता है, और मेरा किसी से कोई वैर नहीं है।” — जैन आगम परंपरा</p>
+    </div>
+
+    <p>यही ज्ञान <strong>श्रीमद्भगवद्गीता</strong> (अध्याय १६, श्लोक ३) में भी प्रतिध्वनित होता है, जहाँ भगवान श्रीकृष्ण
+      अहिंसा और अक्रोध के साथ क्षमा को सर्वोच्च दैवी गुणों (<em>दैवी संपद</em>) में सूचीबद्ध करते हैं:</p>
+
+    <div class="shlok-box">
+      <p class="shlok-sanskrit">तेजः क्षमा धृतिः शौचमद्रोहो नातिमानिता ।<br>भवन्ति सम्पदं दैवीमभिजातस्य भारत ॥</p>
+      <p class="shlok-translation">“हे भरतवंशी! तेज, क्षमा, धैर्य, पवित्रता, किसी से द्रोह न करना और अति अभिमान का
+        अभाव—ये सभी दैवी संपदा के साथ जन्मे पुरुष के लक्षण हैं।” — भगवद्गीता १६.३</p>
+    </div>
+
+    <p>इसी प्रकार, <strong>विदुर नीति</strong> (महाभारत, उद्योग पर्व) में महात्मा विदुर क्षमा को दुर्बलता का प्रतीक
+      मानने के बजाय बुद्धिमानों की परम शक्ति के रूप में महिमामंडित करते हैं:</p>
+
+    <div class="shlok-box">
+      <p class="shlok-sanskrit">क्षमा वशीकृतिर्लोके क्षमया किं न साध्यते ।<br>शान्तिखड्गः करे यस्य किं करिष्यति दुर्जनः
+        ॥</p>
+      <p class="shlok-translation">“इस संसार में क्षमा वशीकरण के समान है; क्षमा से क्या सिद्ध नहीं हो सकता? जिसके हाथ
+        में शांति रूपी तलवार है, उसका दुष्ट व्यक्ति भी क्या बिगाड़ सकता है?” — विदुर नीति</p>
+    </div>
+
+    <p>और चाणक्य नीति से:</p>
+    <div class="shlok-box">
+      <b>अध्याय 9, श्लोक 1</b> <br>
+      <p class="shlok-sanskrit">
+        मुक्तिमिच्छसि चेत्तात विषयान्विषवत्त्यज। <br>
+        क्षमार्जवदयाशौचं सत्यं पीयूषवत्पिब॥</p>
+
+      <p class="shlok-translation">हे प्रिय! यदि तुम मोक्ष की इच्छा रखते हो, तो सांसारिक भोगों को विष के समान त्याग दो और क्षमा, सरलता, दया, पवित्रता तथा सत्य को अमृत के समान ग्रहण करो।</p>
+
+      <br> <b>अध्याय 12, श्लोक 11</b> <br>
+
+      <p class="shlok-sanskrit">
+        सत्यं माता पिता ज्ञानं धर्मो भ्राता दया सखा। <br>
+        शान्तिः पत्नी क्षमा पुत्रः षडेते मम बान्धवाः॥ </p>
+
+      <p class="shlok-translation">सत्य मेरी माता है, ज्ञान मेरे पिता हैं, धर्म मेरा भाई है, दया मेरी मित्र है, शांति मेरी पत्नी है और क्षमा मेरा पुत्र है। ये छह मेरे सच्चे संबंधी हैं।</p>
+
+    </div>
+
+    <h2>एक जैन कथा: भगवान महावीर और चंडकौशिक</h2>
+    <div class="fable-box">
+      <h3>वह विषधर सर्प जिसने शांति का पाठ सीखा</h3>
+      <p>गहन साधना के अपने विचरण काल के दौरान, भगवान महावीर कौशाम्बी गाँव के पास एक निर्जन वन की ओर बढ़े। ग्रामीणों ने
+        उनसे उस वन में न जाने की प्रार्थना की और चेतावनी दी कि उस जंगल में <strong>चंडकौशिक</strong> नामक एक अत्यंत
+        विषैला नाग रहता है, जिसकी दृष्टि मात्र से ही प्राणघातक अग्नि बरसती है।</p>
+      <p>भय से अविचलित, महावीर शांत भाव से वन में प्रविष्ट हुए और गहन, मौन ध्यान में लीन होकर खड़े हो गए। किसी के आने की
+        आहट पाकर चंडकौशिक ज़ोर-ज़ोर से फुफकारता हुआ बाहर निकला। यह देखकर कि तपस्वी न तो भागा और न ही तनिक विचलित हुआ,
+        क्रोध से आगबबूला होकर नाग ने पूरी शक्ति से महावीर के पैर पर प्रहार किया और अपने विषदंत उनकी त्वचा में गहरे गड़ा
+        दिए।</p>
+      <p>घाव से रक्त के स्थान पर शुद्ध श्वेत दूध की धारा बह निकली, और महावीर के शांत मुखमंडल पर क्रोध की एक रेखा भी नहीं
+        उभरी। काँपते और थके हुए नाग की ओर असीम करुणा से देखते हुए महावीर ने कोमल स्वर में कहा: <em>“बुज्झ, बुज्झ
+          चंडकौशिक”</em>—“जाग, जाग चंडकौशिक; देख तेरे क्रोध ने तेरी ही आत्मा का क्या हाल कर दिया है।”</p>
+      <p>उसी क्षण, उस सर्प की आँखों के सामने उसके पूर्व जन्मों की स्मृति कौंध गई। पश्चाताप से अभिभूत और महावीर की
+        निस्वार्थ क्षमा से सराबोर होकर चंडकौशिक ने समस्त हिंसा का त्याग कर दिया। बाद में जब स्थानीय ग्रामीणों ने उस शांत
+        पड़े सर्प पर पत्थर भी फेंके, तब भी उसने कोई प्रतिकार नहीं किया और अपनी अंतिम श्वास तक शांतिपूर्ण सहनशीलता का
+        पालन किया।</p>
+    </div>
+
+    <footer class="post-footer">
+      मिच्छामि दुक्कडम् — जाने-अनजाने में पहुँचाया गया कोई भी कष्ट शांति में विलीन हो जाए।
+    </footer>
+  </div>
+  <a href="https://survival8.blogspot.com/2026/09/uttam-arjav-or-straightforwardedness.html" class="customLink"
+    target="_blank">Next &raquo;</a> &nbsp;&nbsp;
+  <a href="https://survival8.blogspot.com/2026/12/uttam-kshama-supreme-forgiveness.html" class="customLink"
+    target="_blank">In English</a> &nbsp;&nbsp;
+</body>
+
+</html>
